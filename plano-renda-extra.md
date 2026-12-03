@@ -1,139 +1,161 @@
-# Plano de Renda Extra — Rotina e Passo a Passo
+# Plano de Renda Extra — versão 2 (corrigida)
 
-> Pesquisa feita em 03/12/2026 com dados do vidIQ (vídeos que performam acima da média do próprio canal).
-> **Ordem de prioridade:** 1) Serviço de perfil (dinheiro rápido) → 2) Canal dark → 3) Infoproduto → 4) Vídeos do marido.
-> Motivo: o serviço dá caixa em semanas; o canal leva 3–6 meses pra monetizar; o infoproduto precisa de dinheiro pra tráfego pago.
+> Pesquisa: vidIQ, 03/12/2026. Os números de "acima da média" mostram quantas vezes o vídeo superou a média do próprio canal. Quanto maior, mais o tema puxou views sozinho.
+> **Ordem de prioridade:** 1) Serviço de perfil (dinheiro rápido) → 2) Canal dark → 3) Vídeos do marido → 4) Infoproduto.
 
 ---
 
-## 1. CANAL DARK (imagem estática + narração)
+## 1. CANAL DARK — 1 imagem só + narração (filosofia / psicologia / reflexão)
 
-### O que a pesquisa mostrou
+### O nicho está vivo e cheio de canal pequeno crescendo
+Quase todos os vídeos abaixo são exatamente o que você quer: **uma imagem (estátua grega, pintura antiga, silhueta) + voz + legenda**, vídeos longos de 20 min a 4h.
 
-**Português (BR) — nicho em alta e pouco concorrido: "Histórias com ___"**
-Formato: história narrada (drama/fofoca/reviravolta) enquanto na tela aparece algo calmo e "satisfatório" (receita, unhas, limpeza, glow up). Canais **pequenos** batendo dezenas a centenas de milhares de views:
-
-| Canal | Inscritos | Vídeo | Views | Acima da média do canal |
-|---|---|---|---|---|
-| Doce História | 20,7 mil | Histórias com Glow Up | 309 mil | 4,8x |
-| Doce História | 20,7 mil | Histórias com Glow Up | 185 mil | 5x |
-| Doce História | 20,7 mil | Histórias com Esmaltação de Unhas | 122 mil | 1,9x |
-| Flor História | 4,8 mil | Histórias com Receitas | 89 mil | 2,4x |
-| Flor História | 4,8 mil | Histórias com Glow Up | 42,6 mil | 7,1x |
-| Du Contos | 5,5 mil | Histórias com Receitas | 11,4 mil | 6,5x |
-| Histórias com Receitas | 2,3 mil | Histórias com Receitas | 36,4 mil | 5,5x |
-| Ed Nerd Reacts | 7 mil | Série "From" — história completa em 1 vídeo (1h56) | 110 mil | 39x |
-
-Vídeos de 15–40 min = mais tempo de exibição = mais dinheiro por view.
-
-**Inglês — nicho "Sleep Stories" (histórias para dormir, tela preta ou 1 imagem fixa)**
-Literalmente UMA imagem estática ou tela preta, 1h a 9h de duração. Audiência assiste até o fim porque dorme ouvindo. CPM em inglês é 3–5x maior que em português.
+**Português (BR)**
 
 | Canal | Inscritos | Vídeo | Views | Acima da média |
 |---|---|---|---|---|
-| Sleep Stories for Restful Nights | 13,6 mil | "Moonlight, Coffee & a Paris Bakery Cat" | 21,7 mil | 443x |
-| Tales by Lamplight | 4,9 mil | "The Caravan Fire – Cozy Sleep Story" | 1,4 mil | 64x |
-| Sleep Dude | 230 | "How Passengers Sleep When Their Train Is Stuck…" | 4,3 mil | 10x |
-| Celticism | 2 mil | "Irish Ghost Stories for Sleep" (série, voz humana) | 4,4 mil | 4,2x |
-| Dr. Hor | 18 mil | "True Crime Stories for Sleep – Black Screen" (vol. 899!) | 6,3 mil | 6x |
+| Racional Estoico | 2 mil | A calma que obriga as pessoas a te respeitarem | 15,9 mil | **56x** |
+| Horizonte Humano | 1,7 mil | Hábitos do estoicismo que aumentam seu poder de atração | 21,5 mil | **24x** |
+| Mente Oculta | 14,5 mil | O que o estoicismo ensina sobre seu valor depois de uma rejeição (1h08) | 43 mil | 6,4x |
+| Mente Oculta | 14,5 mil | Por que você aceita migalhas de afeto (1h27) | 9,3 mil | 1,6x |
+| Aprendizado Estoico | 6,5 mil | Pare de ser bonzinho e comece a ser inteligente (postado há 3 dias) | 10 mil | 13x |
+| Vive Estoico | 11,8 mil | Como ser respeitado em qualquer ambiente (2h) | 15,8 mil | 11x |
+| Vida Estóica | 31 mil | Como usar a rejeição a seu favor — psicologia reversa | 8 mil | 4,8x |
+| Luciane Mota | 20 mil | A psicologia do rebanho | 1,6 mil | 32x |
 
-Sub-nichos que funcionam: *cozy sleep story* (aconchegante), *ghost stories for sleep*, *true crime for sleep*, *history for sleep*.
+**Inglês (paga 3–5x mais por view)**
 
-### Minha recomendação
-- **Começar em português com "Histórias com ___"** (você entende o público, roteiro mais fácil de escrever).
-- Escolha UM visual e mantenha: ex. "Histórias com Receitas" — gravar/baixar vídeos de receita no fundo.
-- Quando estiver com rotina, abrir um 2º canal em inglês de *sleep stories* (imagem única, 1–2h).
+| Canal | Inscritos | Vídeo | Views | Acima da média |
+|---|---|---|---|---|
+| Stoic Philosophy Rules | 1,2 mil | Become Unrecognizable in 30 Days | 24 mil | **165x** |
+| Stoic Mind Rewire | 1,2 mil | Everything Falls Into Place When You Master These 7 Stoic Truths | 10 mil | **147x** |
+| The Stoic Method | 5,7 mil | Just One Night… Stoicism to Reprogram Your Mind Overnight (4h32) | **157 mil** | 4,9x |
+| Stoicism Codes | 2,9 mil | How To Force Your Brain To Crave Doing Hard Things | 9,8 mil | 41x |
+| Stoic Secret | 4,7 mil | Everything Falls Into Place When You Learn These 7 Stoic Truths | 37 mil | 15x |
+| Stoic Everyday | 2,9 mil | Talk to Yourself Like This and Your Life Will Change (2h13) | 15,5 mil | 17x |
 
-### ⚠️ Cuidado importante (regra do YouTube)
-O YouTube desmonetiza conteúdo "produzido em massa/repetitivo" e 100% IA sem valor humano. Pra se proteger:
-- Roteiro **seu** (pode usar IA pra rascunho, mas reescreva com seu jeito).
-- Voz: a sua é o melhor. Se usar voz de IA, use uma boa e consistente.
-- Nunca reupe vídeo/história de outro canal.
+### O que os títulos campeões têm em comum
+São **dores de relacionamento e autoestima**, não "aula de filosofia":
+- rejeição, migalhas de afeto, ser respeitado, parar de ser bonzinho, solidão, pensar demais
+- formato **lista com número** ("7 verdades", "12 lições", "10 atitudes")
+- o filósofo entra como **autoridade** (Marco Aurélio, Sêneca, Epicteto), mas o assunto é a vida da pessoa.
 
-### Passo a passo pra criar
-1. Criar conta Google nova só pro canal → criar canal com nome do nicho (ex: "Histórias da Cozinha").
-2. Logo + banner no Canva (grátis).
-3. Assistir 3 vídeos do "Doce História" e anotar: como começa (gancho nos primeiros 15s), duração, tipo de história, thumbnail.
-4. Ferramentas grátis: **CapCut** (edição), **Canva** (thumb), **ChatGPT/Claude** (ajuda no roteiro), voz própria ou ElevenLabs.
-5. Meta: **3 vídeos por semana** nos primeiros 3 meses.
-6. Monetização: 1.000 inscritos + 4.000h de exibição (vídeos longos ajudam muito nisso).
+👉 **Sub-nicho recomendado: "Estoicismo/psicologia para relacionamentos e autoestima"** — é onde estão os maiores saltos de views e é público majoritariamente feminino + masculino (os dois assistem).
 
----
+### Por que o seu canal antigo provavelmente caiu (e como evitar)
+Não dá pra saber com certeza sem ver o aviso do YouTube — **olhe o e-mail que o YouTube mandou**, ele diz a política. As causas mais comuns nesse tipo de canal:
 
-## 2. INFOPRODUTO (PDF / e-book) — como fazer a pesquisa de mercado
+1. **Usar nome, rosto ou voz do Warren Buffett** (ou de outra pessoa famosa) → é tratado como **falsificação de identidade / enganação**. Isso derruba canal inteiro, não só o vídeo. *Esse é o suspeito número 1 no seu caso.*
+2. **Conteúdo inautêntico / produzido em massa**: vídeos todos com o mesmo molde, texto de IA sem revisão, upload em volume. Em jan/2026 o YouTube removeu 16 canais (35 milhões de inscritos somados) por isso.
+3. **Trechos de vídeos/entrevistas de outros** (direito autoral — 3 avisos = canal derrubado).
 
-Você está certa: **modelar, não copiar.** Passo a passo:
+**Regras pro canal novo:**
+- ❌ Nunca use nome de pessoa famosa viva no título como se fosse ela falando. Use filósofos antigos (domínio público) ou temas.
+- ❌ Nada de recorte de entrevista, filme, podcast.
+- ✅ Roteiro reescrito por você (IA pode ajudar no rascunho, mas mude exemplos, coloque histórias suas). Voz de IA pode, se o roteiro for original.
+- ✅ Imagens: pinturas/estátuas de domínio público (Wikimedia Commons) ou geradas por você.
+- ✅ Varie um pouco o formato (às vezes uma história, às vezes perguntas pro ouvinte) pra não parecer fábrica.
+- Se ainda tiver acesso, você pode **recorrer (apelar)** da remoção do canal antigo pelo YouTube Studio / e-mail de aviso.
 
-1. **Biblioteca de Anúncios do Meta** (facebook.com/ads/library) → País: Brasil → Categoria: Todos os anúncios.
-2. Pesquise palavras de dor: "e-book", "guia", "pdf", "método", "receitas", "emagrecer", "ansiedade", "maternidade", "organização", "renda extra".
-3. **O sinal de ouro:** um mesmo anunciante com **vários anúncios ativos há mais de 30 dias**. Ninguém paga anúncio por 1 mês se não vende. Isso = produto validado.
-4. Monte uma planilha com 10–20 produtos: nome | promessa | preço | página de vendas | há quanto tempo roda | quantos anúncios.
-5. Entre na página de vendas e anote: promessa principal, bônus, garantia, preço.
-6. **Mude o ângulo**, ex.:
-   - Original: "Guia de marmitas fit" → Seu: "Marmitas fit para mães que trabalham fora (30 min no domingo)"
-   - Mesma necessidade, público mais específico = menos concorrência.
-7. Valide antes de gastar: poste o tema no Instagram/TikTok ou faça um teste com R$ 10–20/dia de tráfego para uma página simples.
-8. Plataformas pra vender: **Kiwify**, **Hotmart**, **Eduzz** (cuidam do pagamento e entrega).
-9. Ticket inicial comum: R$ 19,90 a R$ 47 + order bump (ex. R$ 9,90).
+### Como fazer o vídeo com 1 imagem (CapCut, 15 min de edição)
+1. Escreva o roteiro (20–40 min falando ≈ 3.000–5.500 palavras).
+2. Grave a voz ou gere (ElevenLabs).
+3. CapCut: coloque **1 imagem** esticada pela duração toda + **zoom lento** (efeito "Ken Burns") pra não ficar parado.
+4. Legenda automática (CapCut → Texto → Legendas automáticas).
+5. Música de fundo baixinha (biblioteca de áudio do YouTube — grátis e liberada).
+6. Thumbnail no Canva: estátua + 3–5 palavras grandes ("PARE DE IMPLORAR").
 
-**Tráfego pago:** só comece quando tiver um caixa que pode perder (sugiro R$ 300–500 de teste). Por isso o serviço de perfil vem primeiro.
-
----
-
-## 3. SERVIÇO DE PERFIL (R$ 150–200) — dinheiro rápido
-
-**Oferta:** "Arrumo seu Instagram em 48h: bio profissional, foto, destaques com capas, link do WhatsApp e 3 posts prontos — R$ 197."
-
-**Pra quem ligar/mandar mensagem:** comércios locais com Instagram fraco (salão, manicure, lanchonete, loja de roupa, oficina, clínica pequena). Procure no Google Maps do seu bairro.
-
-**Roteiro de abordagem (WhatsApp ou ligação):**
-> "Oi, [nome], tudo bem? Sou a [seu nome], aqui do [bairro]. Vi o Instagram de vocês e tem uns ajustes simples que fazem mais clientes chamarem no WhatsApp. Eu faço isso em 2 dias por R$ 197. Posso te mandar um antes/depois de exemplo?"
-
-**Dicas:**
-- Faça o primeiro de graça ou por R$ 50 (amiga, parente) e use como **portfólio antes/depois**.
-- Meta: **10 contatos por dia** → normalmente 1–2 fecham por semana.
-- Depois ofereça manutenção mensal (ex: R$ 300/mês por 8 posts) = renda recorrente.
-
----
-
-## 4. VÍDEOS PRO MARIDO (sem saber editar)
-
-**Método "copiar a estrutura":**
-1. Ache 1 vídeo do nicho dele que você ACHA bonito (Reels/TikTok) e salve.
-2. Assista no mudo e anote: quanto tempo dura cada corte (geralmente 1–3s), onde aparece texto, que música usa.
-3. No **CapCut**, procure **"Modelos" (Templates)** — você escolhe um modelo de edição pronto e só troca pelos vídeos dele. É o jeito mais fácil de começar.
-4. Fórmula básica de vídeo curto:
-   - 0–3s: gancho (frase forte na tela)
-   - 3–20s: conteúdo, cortes rápidos, legenda automática (CapCut → Texto → Legendas automáticas)
-   - Final: chamada ("me segue", "chama no direct")
-5. Grave em pé, com luz de janela de frente, celular na vertical.
-6. Faça 1 vídeo por dia por 30 dias. No vídeo 20 você já vai editar sem pensar.
-
-> Me diga qual é o trabalho/nicho do seu marido que eu procuro vídeos-modelo específicos pra você copiar a edição.
+### Primeiros 10 títulos (modelados dos campeões, já com ângulo novo)
+1. 7 lições estoicas para parar de aceitar migalhas de afeto
+2. Por que quem te ignora volta quando você muda isso — Sêneca
+3. A psicologia de quem nunca pede desculpas
+4. 10 sinais de que você está se abandonando para agradar os outros
+5. Marco Aurélio: como ficar em paz quando alguém te decepciona
+6. O silêncio que faz as pessoas te respeitarem
+7. Pare de explicar tanto: 8 regras estoicas
+8. Por que pessoas boas atraem pessoas que as usam
+9. Como parar de pensar demais à noite — Epicteto (vídeo de 1h pra dormir)
+10. 12 frases estoicas pra quando você se sentir sozinha
 
 ---
 
-## 5. ROTINA SEMANAL (≈2–3h por dia)
+## 2. VÍDEOS DO MARIDO (eletricista) — o que está bombando
 
-| Dia | Manhã (1h) | Tarde/Noite (1–2h) |
+Shorts de eletricista crescendo muito em canais pequenos:
+
+| Canal | Inscritos | Vídeo | Views | Acima da média |
+|---|---|---|---|---|
+| Marcus Vinnícius | 1,3 mil | Chuveiro de 7.500W com disjuntor de 20A? Entenda o perigo! | **151 mil** | **275x** |
+| Eletrocutando Manutenção | 18 mil | Como instalar um wallbox (carro elétrico) — 20 seg | 128 mil | 120x |
+| Rede Fortaço | 67 mil | A tomada ficou atrás do armário? 😂 | 55 mil | 97x |
+| marlon sousa | 100 mil | Quais requisitos a norma pede pra fazer isso? | 141 mil | 40x |
+| Jamirpedreiro | 5,2 mil | Gambiarra que pode custar caro | 50 mil | 18x |
+| Alan Elétrica Silva | 14,8 mil | Como medir quanto cabo você vai precisar (26 seg) | 37 mil | 5,8x |
+
+### Os 3 formatos que ele deve gravar (não precisa aparecer o rosto)
+1. **"Isso é perigoso!"** — filma a gambiarra que encontrou no cliente, explica o risco em 30–60s. *(É o que mais viraliza.)*
+2. **"Antes e depois"** — quadro bagunçado → quadro organizado.
+3. **"Pergunta do cliente"** — "Posso ligar chuveiro de 7.500W em disjuntor de 20A?" e responde.
+
+### Como você edita (CapCut, 10 min)
+- Ele só filma com o celular na vertical e fala explicando (ou você narra depois).
+- Você corta as partes paradas, põe **frase-gancho no topo** nos primeiros 3s ("ISSO PODE PEGAR FOGO 🔥"), legenda automática, e no final: "Precisa de eletricista em [cidade]? Chama no WhatsApp".
+- Poste o MESMO vídeo em: YouTube Shorts + Instagram Reels + TikTok + Status do WhatsApp.
+- Meta: 1 vídeo por serviço que ele fizer. Isso vira **cliente local**, não só views.
+
+---
+
+## 3. INFOPRODUTO — nicho definido
+
+Analisei suas 3 opções naturais. Recomendação:
+
+### 🥇 Opção A (recomendada): PDF ligado ao seu canal
+**"Pare de aceitar migalhas: guia de 21 dias para recuperar o amor-próprio"** (ou dependência emocional / autoestima feminina).
+- **Por quê:** é exatamente a dor dos vídeos que mais performam no nicho do canal. O canal vira **vitrine grátis** (link na descrição + comentário fixado) → você vende sem depender só de tráfego pago.
+- Mercado validado: dependência emocional, autoestima e relacionamento estão entre os temas que mais rodam anúncios no Brasil.
+- Preço: R$ 27–47 + bônus (áudios de meditação, diário de 21 dias).
+- ⚠️ Não prometa tratamento ou cura — é "guia de reflexão", não terapia.
+
+### 🥈 Opção B: PDF com o conhecimento do seu marido
+**"Kit Eletricista Lucrativo: modelo de orçamento + tabela de preços + mensagens prontas para fechar serviço"** — vendido para eletricistas iniciantes.
+- Ou para o público leigo: "Guia da casa segura: 15 gambiarras elétricas que podem causar incêndio".
+- Vantagem: os vídeos dele viram a vitrine. Menos concorrência que o nicho de autoestima.
+
+### Como validar antes de escrever (1 semana)
+1. Biblioteca de Anúncios do Meta (facebook.com/ads/library) → Brasil → pesquise: "dependência emocional", "amor-próprio", "autoestima", "migalhas" (para a opção A) e "eletricista", "orçamento elétrica" (opção B).
+2. Anote quem tem **vários anúncios ativos há 30+ dias** → é produto que vende.
+3. Abra as páginas de venda: anote promessa, preço, bônus.
+4. Faça a sua versão com ângulo diferente (ex.: "com filosofia estoica", "para mulheres acima de 30", "em 21 dias").
+5. Vender por Kiwify ou Hotmart.
+
+---
+
+## 4. SERVIÇO DE PERFIL (R$ 150–200) — sem mudanças
+Oferta: "Arrumo seu Instagram em 48h — bio, foto, destaques, link de WhatsApp e 3 posts — R$ 197". 10 contatos por dia em comércios do bairro (Google Maps). Primeiro cliente barato/grátis pra virar portfólio antes/depois.
+*Dica extra:* **o primeiro "cliente" é o seu marido** — arrume o Instagram dele de eletricista e use como portfólio.
+
+---
+
+## 5. ROTINA SEMANAL (≈2–3h/dia)
+
+| Dia | Manhã (1h) | Noite (1–2h) |
 |---|---|---|
-| Segunda | 10 abordagens serviço de perfil | Roteiro vídeo 1 do canal |
-| Terça | 10 abordagens + entregar clientes | Gravar/editar vídeo 1 → postar |
-| Quarta | 10 abordagens | Vídeo do marido (1) + roteiro vídeo 2 |
-| Quinta | Entregar clientes | Gravar/editar vídeo 2 → postar |
-| Sexta | 10 abordagens | Vídeo do marido (2) + roteiro vídeo 3 |
-| Sábado | Gravar/editar vídeo 3 → postar | **1h Biblioteca de Anúncios** (pesquisa infoproduto) |
-| Domingo | **Descanso** | 30 min: revisar números da semana |
+| Segunda | 10 contatos (serviço de perfil) | Roteiro vídeo do canal |
+| Terça | 10 contatos | Voz + edição (1 imagem) → postar |
+| Quarta | Editar 2 Shorts do marido | Roteiro vídeo 2 |
+| Quinta | 10 contatos / entregar clientes | Voz + edição → postar |
+| Sexta | Editar 2 Shorts do marido | Roteiro vídeo 3 |
+| Sábado | Voz + edição → postar | 1h Biblioteca de Anúncios |
+| Domingo | Descanso | 30 min revisar números |
 
-### Metas de 90 dias
-- **Mês 1:** 3–5 clientes de perfil (R$ 600–1.000) · 12 vídeos no canal · planilha com 20 infoprodutos.
-- **Mês 2:** 2 clientes em manutenção mensal · 24 vídeos · escolher 1 ideia de infoproduto e escrever o PDF.
-- **Mês 3:** lançar o PDF na Kiwify · testar R$ 300 de tráfego · avaliar se o canal está perto da monetização.
+**Metas 90 dias:** Mês 1 — 12 vídeos no canal, Instagram do marido arrumado, 3 clientes de perfil. Mês 2 — 24 vídeos, escolher A ou B e escrever o PDF. Mês 3 — lançar PDF, link no canal, testar R$ 300 em anúncio.
 
 ---
 
 ### Fontes
 - Dados de canais: vidIQ (outliers, dez/2026)
-- [27 Ideias de Canal Dark no YouTube (Pixo)](https://pixo.video/pt/blog/faceless-youtube-channel-ideas)
-- [23 Nichos do YouTube Sem Rosto em 2026 (Opus)](https://www.opus.pro/pt-br/blog/faceless-youtube-niches-2026)
-- [Canal Dark YouTube 2026 (Cut.pro)](https://cut.pro/pt-BR/blog/faceless-youtube-channel-2026)
+- [YouTube's war on AI slop (WebProNews)](https://www.webpronews.com/youtubes-war-on-ai-slop-collides-with-faceless-creators-who-built-the-platform-first/)
+- [16 channels with 35 million subs wiped out (IBTimes)](https://www.ibtimes.co.uk/youtube-cracks-down-ai-generated-content-1800213)
+- [YouTube inauthentic content enforcement 2026 (Flocker)](https://flocker.tv/posts/youtube-inauthentic-content-ai-enforcement/)
+- [How YouTube treats AI in 2026 (AIR Media-Tech)](https://air.io/en/news-air/how-youtube-treats-ai-in-2026-new-update)
+- [YouTube AI policy (ytgrowth)](https://ytgrowth.io/blog/youtube-ai-policy)
