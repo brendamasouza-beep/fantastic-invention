@@ -1,11 +1,11 @@
-# EN Script 03: "Women Who Wake Up at 3 A.M. and Can't Fall Back Asleep Are Actually…"
+# EN Script 03: "People Who Wake Up at 3 A.M. and Can't Fall Back Asleep Are Actually…"
 
-> **Adaptação para inglês do Roteiro 03.** Público: mulheres de 35 a 65 anos (EUA, Reino Unido, Canadá e Austrália).
+> **Adaptação para inglês do Roteiro 03.** Público: **adultos de 35 a 65 anos, homens e mulheres** (EUA, Reino Unido, Canadá e Austrália). *(Versão neutra: a característica 3 agora fala da menopausa nas mulheres E do banheiro à noite / próstata / apneia nos homens.)*
 > **O que mudou em relação à versão em português:**
 > - cafezinho da tarde → "the 3 p.m. coffee";
 > - "tacinha de vinho" → "a glass of wine to unwind", que é muito comum nesse público;
 > - CVV → 988 (EUA) e Samaritans (Reino Unido);
-> - ginecologista → "your doctor or OB-GYN".
+> - ginecologista → "your doctor".
 >
 > **Instruções de leitura:** as anotações entre [colchetes] **não vão para a voz**. Ritmo de uns 140 palavras por minuto, calmo e firme. Este vídeo é para assistir, não para dormir.
 
@@ -13,11 +13,11 @@
 
 ## Ficha
 
-- **Title (A):** Women Who Wake Up at 3 A.M. and Can't Fall Back Asleep Are Actually… (It's Not Just Age)
+- **Title (A):** People Who Wake Up at 3 A.M. and Can't Fall Back Asleep Are Actually… (It's Not Just Age)
 - **Title (B):** If You Wake Up at 3 A.M. Every Night, This Is What's Really Happening | Sleep Psychology
 - **Thumbnail:** "3:00 AM" bem grande em vermelho, com "IT'S NOT JUST AGE" embaixo; quarto escuro e um relógio digital
 - **Duração:** cerca de 12 minutos (cerca de 1.750 palavras)
-- **Imagem:** 1 só (quarto escuro, mulher de costas e o relógio marcando 3:00) com zoom lento
+- **Imagem:** 1 só (quarto escuro, uma pessoa de costas, sem dar para ver se é homem ou mulher, e o relógio marcando 3:00) com zoom lento
 
 ---
 
@@ -33,19 +33,19 @@ You didn't need the bathroom. You didn't have a nightmare. No one called for you
 
 [pause]
 
-Most women think it's just age. That their body is "broken." That it's anxiety, and there's nothing to be done.
+Most people think it's just age. That their body is "broken." That it's anxiety, and there's nothing to be done.
 
 But when you look at what sleep science has actually found, that three a.m. wake-up has an explanation. Actually… it has five.
 
-Today I'm going to show you **the five traits of women who wake up in the middle of the night and can't get back to sleep**, and **four things you can start doing tonight**.
+Today I'm going to show you **the five traits of people who wake up in the middle of the night and can't get back to sleep**, and **four things you can start doing tonight**.
 
-The answer to the title comes with the very first trait. And in the fourth one, there's a habit almost every woman I know has. It looks harmless… and it might be exactly what's waking you up.
+The answer to the title comes with the very first trait. And in the fourth one, there's a habit almost everyone I know has. It looks harmless… and it might be exactly what's waking you up.
 
 ---
 
 ## [TRAIT 1: Your body already did the heavy lifting — 1:15]
 
-Here's the first trait: **a woman who wakes up at three a.m. is actually someone whose body has already finished the most important part of sleep.**
+Here's the first trait: **someone who wakes up at three a.m. is actually someone whose body has already finished the most important part of sleep.**
 
 Let me explain.
 
@@ -65,7 +65,7 @@ But that still doesn't explain why you **can't get back** to sleep. To understan
 
 ## [TRAIT 2: You spend more time in bed than your body can sleep — 2:50]
 
-The second trait sounds strange: **women who wake up in the night often spend more time in bed than their body is able to sleep.**
+The second trait sounds strange: **people who wake up in the night often spend more time in bed than their body is able to sleep.**
 
 Think about it. You get home exhausted and you think, "Tonight I'm going to bed early to catch up." You get in bed at nine thirty. The alarm goes off at six thirty. That's nine hours in bed.
 
@@ -79,31 +79,31 @@ And still, the young people slept close to nine hours on average. The older peop
 
 So if you spend nine hours in bed and your body only sleeps six and a half, there are two and a half hours left over. And those awake hours don't come spread out. They tend to come all together, in the middle of the night, in the dark, when sleep is already light.
 
-But there's a reason sleep gets even lighter for many women, especially after forty. And it's something people rarely talk about out loud.
+But after forty, there's another reason sleep gets lighter. The body itself starts to change, for women and for men. And it's something people rarely talk about out loud.
 
 ---
 
-## [TRAIT 3: Your body may be changing — 4:50]
+## [TRAIT 3: After forty, the body starts to change — 4:50]
 
-The third trait: **many women who start waking up at night in their forties and early fifties are actually going through the transition into menopause.**
+The third trait: **many people who start waking up at night in their forties and fifties are going through real changes in the body. And those changes are different for women and for men.**
 
-Before your last period, there's a phase that can last several years, called perimenopause. Hormones start to fluctuate. And along with them come the famous hot flashes, which at night turn into night sweats. You wake up hot, throw the covers off, then you're cold. And just like that, the night is over.
+For women, there's a phase before the last period, called perimenopause, that can last several years. Hormones start to fluctuate. And along with them come hot flashes, which at night turn into night sweats. You wake up hot, throw the covers off, then you're cold. And just like that, the night is over. In the United States, a large study called SWAN, the Study of Women's Health Across the Nation, followed thousands of women for years through this stage of life, and found that sleep problems become more common during the menopause transition, especially in women who have hot flashes.
 
-In the United States, a large study called SWAN, the Study of Women's Health Across the Nation, followed thousands of women for years, through exactly this stage of life. And it found that sleep problems become more common during the menopause transition, especially in women who have hot flashes.
+For men, the change often shows up differently. One of the most common reasons men over fifty wake up at night is needing the bathroom. Doctors call it nocturia, and it becomes more common with age, in men and in women. In men, an enlarged prostate is often part of the story. And there's another one: sleep apnea, when breathing briefly stops during sleep, is more common in men. Many men live with it for years without knowing. The only clues are waking up tired… and a partner who complains about the snoring.
 
-So many women go through this in silence, thinking it's "all in their head," or that it's just stress.
+So many people go through this in silence, thinking it's "just getting older," or that it's all in their head.
 
 [pause]
 
-If you're between forty and fifty-five, you wake up feeling hot, your periods are changing, and your sleep has gotten worse lately: **that deserves a conversation with your doctor or your OB-GYN.** There are treatments, and you don't have to get through this alone, in the dark.
+If you're over forty and you've noticed night sweats, more trips to the bathroom at night, loud snoring, or your sleep has simply gotten worse lately: **that deserves a conversation with your doctor.** These things have treatments, and you don't have to get through this alone, in the dark.
 
-Now, there's something that disrupts sleep for women of every age. It's that habit I mentioned at the beginning.
+Now, there's something that disrupts sleep at every age. It's that habit I mentioned at the beginning.
 
 ---
 
 ## [TRAIT 4: The afternoon coffee — 6:20]
 
-The fourth trait: **women who wake up at night often have their coffee too late in the day.**
+The fourth trait: **people who wake up at night often have their coffee too late in the day.**
 
 I know. … That one hurts.
 
@@ -125,7 +125,7 @@ But of all the traits, the fifth one has the most to do with who you are.
 
 ## [TRAIT 5: You're the night watch of your home — 7:50]
 
-The fifth trait: **the woman who wakes up in the night is, most of the time, the one who keeps watch over the house.**
+The fifth trait: **the person who wakes up in the night is, most of the time, the one who keeps watch over the house.**
 
 You're the one who hears it when the kids cough. The one who gets up to check whether the front door is locked. The one who remembers, at three a.m., that there's a school meeting tomorrow and the dog food is running out. Your mind has been on alert all day long. And it doesn't know how to switch off just because you lay down.
 
@@ -137,7 +137,7 @@ The Scottish sleep researcher Colin Espie describes it this way: sleep is someth
 
 [pause]
 
-And who tries the hardest? … The responsible woman. The one who wants to do everything right… even sleeping.
+And who tries the hardest? … The responsible one. The one who wants to do everything right… even sleeping.
 
 ---
 
@@ -169,7 +169,7 @@ Now, the four things.
 
 Ten thirty at night. Three a.m.
 
-Those awake hours that everyone calls "just age" are actually telling a different story. A body that already did the heavy lifting of sleep. More time in bed than you need. Maybe a new stage of life. A coffee a little too late. And a woman who never takes her mind off duty.
+Those awake hours that everyone calls "just age" are actually telling a different story. A body that already did the heavy lifting of sleep. More time in bed than you need. Maybe a new stage of life. A coffee a little too late. And someone who never takes their mind off duty.
 
 None of this is your fault. … But almost all of it can be adjusted.
 
@@ -184,12 +184,12 @@ And tell me in the comments: **what time do you go to bed, and what time do you 
 ## Description (copiar e colar)
 
 ```
-You fall asleep exhausted… and at 3 a.m. your mind switches on and you can't get back to sleep? In this video: the 5 traits of women who wake up in the middle of the night, and 4 things you can start doing tonight.
+You fall asleep exhausted… and at 3 a.m. your mind switches on and you can't get back to sleep? In this video: the 5 traits of people who wake up in the middle of the night, and 4 things you can start doing tonight.
 
 00:00 Waking up at 3 a.m.
 01:15 1. Your body already did the heavy lifting
 02:50 2. More time in bed than your body can sleep
-04:50 3. The menopause transition
+04:50 3. After forty, the body starts to change
 06:20 4. The afternoon coffee
 07:50 5. The night watch of the home
 09:20 An important note
@@ -201,6 +201,7 @@ You fall asleep exhausted… and at 3 a.m. your mind switches on and you can't g
 Studies mentioned:
 • Klerman, E. & Dijk, D.-J. (2008). "Age-related reduction in the maximal capacity for sleep." Current Biology.
 • SWAN, Study of Women's Health Across the Nation: sleep across the menopause transition (Kravitz et al., 2003; 2008).
+• Bosch, J. L. & Weiss, J. P. (2010). "The prevalence and causes of nocturia." Journal of Urology.
 • Drake, C. et al. (2013). "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed." Journal of Clinical Sleep Medicine.
 • Ebrahim, I. et al. (2013). "Alcohol and sleep I: effects on normal sleep." Alcoholism: Clinical and Experimental Research.
 • Tang, N., Schmidt, D. & Harvey, A. (2007). "Sleeping with the enemy: clock monitoring in the maintenance of insomnia." Journal of Behavior Therapy and Experimental Psychiatry.
@@ -211,20 +212,20 @@ This video is for general education and is not medical advice. If you are strugg
 
 Script researched and written by the channel. Voice and visuals created with the help of AI tools.
 
-#sleep #insomnia #menopause
+#sleep #insomnia #psychology
 ```
 
 ---
 
 ## Next 10 titles for the "…Are Actually…" series (em inglês)
 
-1. Women Who Apologize for Everything Are Actually… (It's Not Just Politeness)
+1. People Who Apologize for Everything Are Actually… (It's Not Just Politeness)
 2. People Who Clean When They're Stressed Are Actually…
 3. If You'd Rather Stay Home on Weekends, You're Not Antisocial. You're…
-4. Women Who Cry in the Shower Are Actually…
-5. She Remembers Everyone's Birthday but No One Remembers Hers. She's Actually…
+4. People Who Cry in the Shower Are Actually…
+5. If You Remember Everyone's Birthday but No One Remembers Yours, You're Actually…
 6. If You Can't Rest Without Feeling Guilty, You're Actually…
-7. Moms Who Eat Their Kids' Leftovers Are Actually…
-8. Women Who Say "I'm Fine" When They're Not Are Actually…
+7. Parents Who Eat Their Kids' Leftovers Are Actually…
+8. People Who Say "I'm Fine" When They're Not Are Actually…
 9. People Who Fall Asleep With the TV On Are Actually… (o mesmo tema fez 679 mil views no Japão)
-10. Women Who Never Ask for Help Are Actually…
+10. People Who Never Ask for Help Are Actually…

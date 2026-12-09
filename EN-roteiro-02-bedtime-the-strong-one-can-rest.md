@@ -1,6 +1,6 @@
 # EN Script 02 — "Listen in Bed (1 Hour)": The Strong One Can Rest Now
 
-> **Adaptação para inglês do Roteiro 02.** Público-alvo: mulheres de 35 a 65 anos nos EUA, Reino Unido, Canadá e Austrália.
+> **Adaptação para inglês do Roteiro 02.** Público-alvo: **adultos de 35 a 65 anos, homens e mulheres**, nos EUA, Reino Unido, Canadá e Austrália. *(Versão neutra: "marido" virou "parceiro(a)", "boa mãe" virou "bom pai/boa mãe" e os papéis de família ficaram para os dois gêneros.)*
 > **O que mudou em relação à versão em português:**
 > - IBGE → uma frase geral sobre as pesquisas de uso do tempo dos EUA e do Reino Unido;
 > - CVV 188 → 988 (EUA) e Samaritans 116 123 (Reino Unido e Irlanda);
@@ -17,10 +17,10 @@
 ## Ficha
 
 - **Title (A):** Listen in Bed (1 Hour) | When You Take Care of Everyone and No One Takes Care of You: Calming Psychology for Sleep
-- **Title (B):** Bedtime Psychology for Women Who Are Tired of Being Strong | 1 Hour, Fall Asleep Gently
+- **Title (B):** Bedtime Psychology for People Who Are Tired of Being the Strong One | 1 Hour, Fall Asleep Gently
 - **Thumbnail text:** "YOU CAN REST NOW"
 - **Duração:** cerca de 48 min de fala + 12 min só de música = **1 hora**
-- **Voz:** feminina, grave e calma, sotaque americano neutro (ou britânico suave). Velocidade 0,85–0,9. Cerca de 105 palavras por minuto.
+- **Voz:** feminina grave e calma (funciona bem para os dois públicos em conteúdo de sono; dá para testar uma masculina grave depois), sotaque americano neutro (ou britânico suave). Velocidade 0,85–0,9. Cerca de 105 palavras por minuto.
 - **Imagem:** 1 só (quarto à noite, abajur aceso, chuva fina na janela) com zoom bem lento
 - **Música:** piano ambiente, sem batida, bem baixinho
 - **Selo de IA:** marque "Altered or synthetic content" se a voz de IA for realista
@@ -93,15 +93,15 @@ Nobody paid you for that. Nobody thanked you. In fact, nobody even saw it.
 
 A sociologist at Harvard University named Allison Daminger interviewed thirty-five couples for a study published in 2019. She wanted to understand a kind of housework that isn't washing, or folding, or cooking. It's the work of thinking about the home. Anticipating what's going to run out. Noticing what needs to be done. Deciding. And then keeping an eye on it, to make sure it actually gets done.
 
-She called it cognitive labor. And she found what you probably already know: in the couples she spoke with, most of that anticipating and monitoring fell on the women. Even when the men also helped with chores.
+She called it cognitive labor. In the couples she spoke with, most of that anticipating and monitoring fell on one person. Very often, the woman. But in almost every family, every household, every workplace, there's someone who ends up being "the one who remembers." The one who keeps the whole thing running in their head.
 
-And time-use surveys in the United States and in Britain keep finding something similar, year after year: women still spend more time than men on housework and on caring for other people. And those surveys only count the work you can see.
+Maybe that's you. Man or woman, if you're that person, you know how heavy it gets. And you know that nobody counts it, because it's work that no one can see.
 
 [pause]
 
 Maybe your tired mind isn't a weakness. Maybe it's a mind that spent the whole day doing two jobs at once: the one everybody sees, and the one nobody sees.
 
-Epictetus, a Stoic philosopher who lived almost two thousand years ago, taught that every person has roles in life. Daughter. Mother. Wife. Sister. And that we should fill each role with dignity. But he never said that one person should fill everybody's roles.
+Epictetus, a Stoic philosopher who lived almost two thousand years ago, taught that every person has roles in life. Son or daughter. Parent. Partner. Brother or sister. And that we should fill each role with dignity. But he never said that one person should fill everybody's roles.
 
 So tonight, before you fall asleep, you don't need to ask yourself why you're so tired. Now you know. … You were doing more than your share.
 
@@ -143,7 +143,7 @@ This story is about a small sentence. A sentence you may have said many times th
 
 "I'll take care of it."
 
-On Tuesday, you said it to your mom, when she asked you to book her doctor's appointment. On Wednesday, you said it to your husband, when he looked at the full sink and sighed. On Thursday, you said it to the coworker who "just couldn't" finish the spreadsheet. And in the family group chat, when someone needed help, you answered before anyone else, like you always do.
+On Tuesday, you said it to your mom, when she asked you to book her doctor's appointment. On Wednesday, you said it to your partner, when they looked at the full sink and sighed. On Thursday, you said it to the coworker who "just couldn't" finish the spreadsheet. And in the family group chat, when someone needed help, you answered before anyone else, like you always do.
 
 "I'll take care of it."
 
@@ -155,7 +155,7 @@ The Stoics had an idea that I think is beautiful for this time of night. Epictet
 
 And notice: "I'll take care of it" almost never comes from a calm choice. It comes fast, almost automatically. It comes from the fear that the other person will be upset. The fear that things will fall apart if you don't hold them. The fear that people will say you've changed.
 
-But your mom's reaction, your husband's reaction, your coworker's reaction… those aren't in your hands. They're in theirs. Only one thing is in your hands: choosing calmly, instead of choosing out of fear.
+But your mom's reaction, your partner's reaction, your coworker's reaction… those aren't in your hands. They're in theirs. Only one thing is in your hands: choosing calmly, instead of choosing out of fear.
 
 [pause]
 
@@ -171,11 +171,11 @@ But that's tomorrow. … Right now, the backpack can stay on the floor, next to 
 
 ## [5. ASKING FOR HELP IS LESS SCARY THAN IT SEEMS — 16:05]
 
-At some point this week, maybe, you picked up your phone to text someone. A friend, a cousin, a sister. You typed: "Honestly… I'm not okay."
+At some point this week, maybe, you picked up your phone to text someone. A friend, a cousin, your brother or sister. You typed: "Honestly… I'm not okay."
 
 You stared at the words for a while. … And then you deleted them.
 
-You deleted them because you thought she has her own problems. That you'd be a bother. That it would seem dramatic. And, most of all, because you're always the one who helps, not the one who asks.
+You deleted them because you thought they have their own problems. That you'd be a bother. That it would seem dramatic. And, most of all, because you're always the one who helps, not the one who asks.
 
 [pause]
 
@@ -293,7 +293,7 @@ Today, at some point, you were hard on yourself.
 
 Maybe because you snapped at your son over spilled milk. Maybe because you forgot to answer an important message. Maybe because you ate standing up again, in a rush, and promised that tomorrow you'll take better care of yourself. Or just because you looked in the mirror and didn't like what you saw.
 
-And then came that voice inside. "You can't handle anything." "Every other woman manages. Why can't you?"
+And then came that voice inside. "You can't handle anything." "Everyone else manages. Why can't you?"
 
 [pause]
 
@@ -307,9 +307,9 @@ Being kind to yourself doesn't make you lazy. … It gives you the strength to t
 
 [pause]
 
-If your mother, your sister, or your best friend had snapped at her child today, after a day like yours, what would you tell her?
+If your best friend had snapped at their kid today, after a day like yours, what would you tell them?
 
-You'd probably say: "You were exhausted. Talk to him tomorrow. You're a good mom."
+You'd probably say: "You were exhausted. Talk to him tomorrow. You're a good parent."
 
 Tonight, you can say that to yourself. … In the same voice.
 
@@ -461,7 +461,7 @@ For today, you've done enough.
 
 For today, your part is over.
 
-Tomorrow, the woman who wakes up will take care of tomorrow.
+Tomorrow, the person who wakes up will take care of tomorrow.
 
 Right now, you can just… be here.
 
@@ -628,7 +628,7 @@ Sleep well.
 ## Description (copiar e colar)
 
 ```
-Listen in bed, with your eyes closed. One hour of calm stories about psychology, Stoicism and rest, for the woman who takes care of everyone and ends the day with no one taking care of her.
+Listen in bed, with your eyes closed. One hour of calm stories about psychology, Stoicism and rest, for anyone who takes care of everyone and ends the day with no one taking care of her.
 
 You don't need to pay attention. If you fall asleep halfway through, even better.
 

@@ -1,7 +1,7 @@
-# Briefing do canal em inglês: "She Rests"
+# Briefing do canal em inglês: "You Can Rest Now"
 
 > Este canal é a casa dos roteiros EN-02 (para ouvir deitada, 1 hora) e EN-03 ("…Are Actually…").
-> Público: **mulheres de 35 a 65 anos nos EUA, Reino Unido, Canadá e Austrália**, que cuidam de todo mundo, dormem mal e se identificam com "ser a forte".
+> Público: **adultos de 35 a 65 anos, homens e mulheres**, nos EUA, Reino Unido, Canadá e Austrália. São pessoas que seguram a família, o trabalho e as contas, dormem mal, pensam demais à noite e se identificam com "ser o forte / a forte" da casa.
 > Pesquisa de concorrência feita no vidIQ em 09/12/2026.
 
 ---
@@ -19,37 +19,43 @@ Não sei qual dos dois foi o seu caso. Se puder, me mande o texto do e-mail que 
 
 ## 1. Posicionamento (a frase que guia tudo)
 
-> **"Psychology and Stoicism for the woman who holds everyone together, and is tired."**
-> (Psicologia e estoicismo para a mulher que segura todo mundo e está cansada.)
+> **"Psychology and Stoicism for anyone who holds everyone together, and is tired."**
+> (Psicologia e estoicismo para quem segura todo mundo e está cansado(a).)
 
 **O que a pesquisa mostrou sobre a concorrência em inglês:**
-- Os canais de "sleep stories" para adultos já existem e são grandes: Stephen Dalton (332 mil inscritos), Michelle's Sanctuary (119 mil) e Sleep Cove (98 mil). Mas todos contam **histórias e literatura**, nenhum faz **psicologia para a mulher cansada**.
+- Os canais de "sleep stories" para adultos já existem e são grandes: Stephen Dalton (332 mil inscritos), Michelle's Sanctuary (119 mil) e Sleep Cove (98 mil). Mas todos contam **histórias e literatura**; nenhum faz **psicologia acolhedora para quem está esgotado**.
 - O canal "Sleep Psychology Stories" tem o nome certo, mas **está parado**: 6 vídeos e só 324 views no total.
 - O formato que explodiu no Japão (psicologia + "para ouvir deitada" + público maduro) **ainda não tem um dono claro em inglês.** Essa é a brecha.
+
+**Decisão: canal para os dois gêneros.** Os modelos que viralizaram (o japonês de psicologia e o The Stoic Method) usam títulos **neutros**. O que puxa a audiência é idade + sono + acolhimento, não o gênero. Por isso:
+- **Títulos e falas neutros** ("People who…", "If you…", "your partner").
+- Quando um tema é **de um gênero só** (menopausa, próstata), ele aparece **dentro** do vídeo, para os dois lados, e não no nome do canal.
+- **Depois de uns 12 vídeos**, olhe em Studio → Análise → Público → **Gênero e idade**, para ver quem está assistindo de verdade e ajustar os temas.
 
 ---
 
 ## 2. Nome do canal
 
-### ✅ Recomendado: **She Rests**
-- **Nome de exibição:** `She Rests · Psychology & Stoicism`
-- **Handle (@):** tente nesta ordem: `@SheRests` → `@SheRestsTonight` → `@SheRestsPsychology`
+### ✅ Recomendado: **You Can Rest Now**
+- **Nome de exibição:** `You Can Rest Now · Psychology & Stoicism`
+- **Handle (@):** tente nesta ordem: `@YouCanRestNow` → `@YouCanRestNowPsych` → `@YouCanRestNowTV`
 - **Por que esse nome:**
-  1. Já é a **promessa do canal**: "ela descansa", a forte finalmente pode descansar.
-  2. Curto, fácil de lembrar e de falar ("go to She Rests").
-  3. Deixa claro que é para mulheres, sem precisar escrever "for women".
+  1. É a **promessa do canal** numa frase: "você pode descansar agora". Funciona para quem é "o forte" ou "a forte" da casa.
+  2. **Neutro:** fala com homens e mulheres na mesma medida.
+  3. É a mesma frase da thumbnail dos vídeos de 1 hora ("YOU CAN REST NOW"). O nome e o vídeo se reforçam.
   4. Funciona tanto para os vídeos de 1 hora quanto para os curtos.
-  5. Busquei "She Rests" no vidIQ e **não achei nenhum canal com esse nome.** Mesmo assim, confira se o @ está livre na hora de criar, porque o YouTube só mostra isso na tela de criação.
+  5. **Checado no vidIQ em 09/12/2026:** não existe canal com esse nome. Mesmo assim, confira se o @ está livre na hora de criar.
 
-### Alternativas (se o nome ou o @ estiverem ocupados)
+**Nomes que eu testei e já estão ocupados** (canais pequenos, mas registrados): "The Soft Hours", "The Quiet Hours — Psychology" e "The Gentle Hour". Evite esses para não confundir.
+
+### Alternativas (se o @ estiver ocupado)
 
 | Nome | Ponto forte | Ponto fraco |
 |---|---|---|
-| **The Soft Hours** | Remete à noite, delicado | Não diz que é para mulheres |
-| **Rest, Strong One** | Fala direto com a "forte" | Um pouco longo |
-| **Quiet Mind for Women** | Dá pra achar na busca | Genérico |
-| **The Tired Strong Woman** | Identificação imediata | Soa pesado |
+| **Rest, Strong One** | Fala direto com quem segura tudo | Um pouco longo |
 | **Lights Off, Mind Off** | Divertido, fala de sono | Menos acolhedor |
+| **The Overthinker's Night** | Bom para busca ("overthinking") | Limita o tema |
+| **Heavy Day, Soft Night** | Poético, neutro | Longo |
 
 ---
 
@@ -89,8 +95,8 @@ Minimalist flat logo icon, a soft cream crescent moon gently cradling a small wa
 
 **Texto do banner** (centralizado, dentro da área segura):
 ```
-SHE RESTS
-Psychology & Stoicism for the woman who holds everyone together
+YOU CAN REST NOW
+Psychology & Stoicism for anyone who holds everyone together
 New bedtime talk every Sunday · Short psychology Tue & Thu
 ```
 - Linha 1: *Cormorant Garamond*, creme, grande.
@@ -113,7 +119,7 @@ Todas as thumbnails seguem o mesmo molde, para o canal ficar reconhecível:
 | Tipo | Imagem | Texto (no máximo 4 palavras) | Cor do texto |
 |---|---|---|---|
 | **Para ouvir deitada (1h)** | Quarto à noite, abajur, chuva | "YOU CAN REST NOW" / "YOUR SHIFT IS OVER" | Creme + um selo âmbar escrito "1 HOUR · LISTEN IN BED" |
-| **"…Are Actually…"** | Cena simbólica (relógio às 3h, banho, mesa de jantar) | O gancho: "3:00 AM", "SHE SAYS I'M FINE" | Creme, com 1 palavra em âmbar |
+| **"…Are Actually…"** | Cena simbólica (relógio às 3h, banho, mesa de jantar) | O gancho: "3:00 AM", "\"I'M FINE\"" | Creme, com 1 palavra em âmbar |
 
 Regras: letras grandes, **no máximo 4 palavras**, nada de rosto de pessoa real e a mesma fonte sempre.
 
@@ -124,7 +130,7 @@ Regras: letras grandes, **no máximo 4 palavras**, nada de rosto de pessoa real 
 ```
 You hold everyone together. Who holds you?
 
-She Rests is a quiet place for the woman who takes care of everyone — the one who remembers every birthday, answers every text, and lies awake at 3 a.m. with a to-do list running through her head.
+You Can Rest Now is a quiet place for anyone who takes care of everyone. The one who remembers every birthday, answers every text, pays every bill, and lies awake at 3 a.m. with a to-do list running through their head.
 
 Here you'll find calm, research-based psychology and timeless Stoic wisdom (Epictetus, Seneca, Marcus Aurelius), told slowly and gently:
 
@@ -145,7 +151,7 @@ Rest now. You've done enough today.
 ## 8. Configurações internas (YouTube Studio)
 
 ### 8.1 Conta e segurança
-- [ ] Crie uma **conta Google nova** só para o canal, por exemplo `sherests.channel@gmail.com` (leia antes o item 0).
+- [ ] Crie uma **conta Google nova** só para o canal, por exemplo `youcanrestnow.channel@gmail.com` (leia antes o item 0).
 - [ ] Crie o canal como **conta de marca** (Brand Account). Assim dá pra adicionar seu marido ou outra pessoa como gerente sem passar a senha.
 - [ ] Ative a **verificação em 2 etapas** na conta Google.
 - [ ] **Studio → Configurações → Canal → Qualificação de recursos → Recursos intermediários → verificar por telefone.**
@@ -155,7 +161,7 @@ Rest now. You've done enough today.
 - **País de residência:** **Brasil**, ou seja, onde você mora de verdade. Esse campo é para pagamento e imposto (AdSense) e **não muda quem vê seus vídeos.** O público vem do idioma inglês, não do país do canal. Colocar "Estados Unidos" sem morar lá dá problema na hora de receber.
 - **Palavras-chave do canal** (copiar e colar):
 ```
-psychology for women, bedtime psychology, sleep talk for women, stoicism for women, calming voice for sleep, fall asleep fast, insomnia help, overthinking at night, mental load, emotional exhaustion, people pleaser, self compassion, women over 40, menopause sleep, anxiety at night, listen in bed, sleep stories for adults, gentle psychology, Marcus Aurelius, Seneca, Epictetus
+psychology, bedtime psychology, sleep talk, stoicism, stoicism for everyday life, calming voice for sleep, fall asleep fast, insomnia help, overthinking at night, mental load, emotional exhaustion, people pleaser, self compassion, adults over 40, menopause sleep, waking up at night, anxiety at night, listen in bed, sleep stories for adults, gentle psychology, Marcus Aurelius, Seneca, Epictetus
 ```
 
 ### 8.3 Padrões de upload (Configurações → Padrões de upload)
@@ -181,7 +187,7 @@ Script researched and written by the channel. Voice and visuals created with the
 ```
 - **Tags padrão:**
 ```
-psychology, psychology for women, bedtime psychology, sleep, fall asleep, insomnia, stoicism, women over 40, overthinking, mental load, calm voice, listen in bed, She Rests
+psychology, bedtime psychology, sleep, fall asleep, insomnia, stoicism, overthinking, mental load, emotional exhaustion, calm voice, listen in bed, You Can Rest Now
 ```
 - **Visibilidade padrão:** Privado. Você revisa e depois agenda.
 
@@ -210,7 +216,7 @@ psychology, psychology for women, bedtime psychology, sleep, fall asleep, insomn
   - **Seções da página inicial:**
     1. 🌙 Listen in Bed (1 Hour)
     2. ☕ "…Are Actually…" (the short psychology series)
-    3. 🏛️ Stoicism for Tired Women
+    3. 🏛️ Stoicism for Tired People
     4. Vídeos populares
 - **Marca d'água** (Branding → Marca d'água do vídeo): o ícone da lua, 150×150 px, PNG transparente, "Vídeo inteiro". Quem clica nele se inscreve.
 - **Links:** por enquanto nenhum. Quando o PDF ficar pronto, o link dele entra aqui.
@@ -221,7 +227,7 @@ psychology, psychology for women, bedtime psychology, sleep, fall asleep, insomn
 |---|---|
 | **Listen in Bed · 1-Hour Bedtime Psychology** | Calm 1-hour talks to fall asleep to. Close your eyes and let it play. |
 | **"…Are Actually…" · Everyday Psychology** | Why we do the things we do, and why it's not your fault. |
-| **Stoicism for Tired Women** | Epictetus, Seneca and Marcus Aurelius for the woman who carries everyone. |
+| **Stoicism for Tired People** | Epictetus, Seneca and Marcus Aurelius for anyone who carries everyone. |
 | **Sleep & the 3 A.M. Mind** | Waking up at night, overthinking, and how to rest again. |
 
 ---
@@ -232,10 +238,10 @@ psychology, psychology for women, bedtime psychology, sleep, fall asleep, insomn
 
 | Tipo de vídeo | 3 hashtags | Tags extras (além das padrão) |
 |---|---|---|
-| **Para ouvir deitada (1h)** | `#sleep #psychology #stoicism` | sleep talk for adults, fall asleep in 10 minutes, calming voice, bedtime story for women, insomnia relief, anxiety at night |
+| **Para ouvir deitada (1h)** | `#sleep #psychology #stoicism` | sleep talk for adults, fall asleep in 10 minutes, calming voice, bedtime talk for adults, insomnia relief, anxiety at night |
 | **"…Are Actually…" sobre sono** | `#sleep #insomnia #menopause` | waking up at 3am, why do I wake up at 3am, can't fall back asleep, perimenopause sleep, middle of the night insomnia |
-| **"…Are Actually…" comportamento** | `#psychology #mentalhealth #women` | people pleaser, women who apologize too much, emotional labor, mental load, self worth |
-| **Estoicismo** | `#stoicism #psychology #women` | Marcus Aurelius, Seneca, Epictetus, stoicism for women, dichotomy of control |
+| **"…Are Actually…" comportamento** | `#psychology #mentalhealth #selfcare` | people pleaser, apologizing too much, emotional labor, mental load, self worth |
+| **Estoicismo** | `#stoicism #psychology #philosophy` | Marcus Aurelius, Seneca, Epictetus, stoicism for everyday life, dichotomy of control |
 
 > As tags ajudam pouco hoje, porque o YouTube usa mais o título, a descrição e a legenda. Mesmo assim vale usar, principalmente para erros de digitação e variações ("3am" / "3 a.m.").
 
@@ -253,8 +259,8 @@ psychology, psychology for women, bedtime psychology, sleep, fall asleep, insomn
 
 **Os 3 primeiros vídeos (ordem de lançamento):**
 1. **Domingo:** EN-02 "Listen in Bed (1 Hour) | When You Take Care of Everyone…" ✅ roteiro pronto
-2. **Terça:** EN-03 "Women Who Wake Up at 3 A.M.… Are Actually…" ✅ roteiro pronto
-3. **Quinta:** "Women Who Apologize for Everything Are Actually…" ⏳ (posso escrever o próximo)
+2. **Terça:** EN-03 "People Who Wake Up at 3 A.M.… Are Actually…" ✅ roteiro pronto
+3. **Quinta:** "People Who Apologize for Everything Are Actually…" ⏳ (posso escrever o próximo)
 
 ---
 
