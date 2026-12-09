@@ -303,3 +303,190 @@
 - [AIR — RPM by niche 2026](https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm) · [vidIQ — profitable niches](https://www.vidiq.com/blog/post/most-profitable-youtube-niches) · [OutlierKit — RPM benchmarks](https://outlierkit.com/resources/youtube-rpm-benchmarks/)
 - [Runway pricing](https://www.runwayml.com/pricing) · [Coverr — Runway/Sora/Veo/Kling](https://coverr.co/blog/runway-vs-sora-vs-veo-3-1-vs-kling-pricing-2026) · [AIMultiple — AI video pricing](https://aimultiple.com/ai-video-pricing)
 - [Agência Roque — canal dark 2026](https://www.agenciaroque.com.br/blog/canal-dark-ainda-vale-a-pena-em-2026-resposta-com-numeros) · [Falconvid](https://falconvid.ai/pt/blog/canais-dark-de-tecnologia-e-ia-que-faturam)
+
+
+---
+
+# FASE 2 — Dados reais verificados (vidIQ, 09/12/2026)
+
+> **O que mudou em relação à Fase 1:** agora todos os canais abaixo têm **data de criação, inscritos, views totais e número de vídeos puxados direto da base do YouTube via vidIQ** (consulta de 09/12/2026). Nada aqui é estimativa de terceiros.
+>
+> **Como achei:** 9 buscas de "vídeos fora da curva" com o **selo de IA do YouTube** ("conteúdo alterado ou sintético"), em 8 idiomas: inglês, espanhol, português, alemão, francês, coreano, japonês e hindi. Mais 1 busca de Shorts. Recorte: publicados nos últimos 3 meses, canal com até 300 mil inscritos. Depois puxei os dados de 80 canais em lote.
+>
+> **Legenda de comprovação:**
+> - ✅ **Comprovado:** o vídeo tem o selo de IA do YouTube, ou o próprio canal declara o uso de IA na descrição.
+> - ⚠️ **Não comprovado:** *qual* ferramenta foi usada (Midjourney, ElevenLabs etc.). O selo só prova que *alguma* IA foi usada.
+> - ❌ **Não tenho:** faturamento de nenhum canal. Não invento receita.
+>
+> **Idade** é contada até 09/12/2026. A coluna **Views/dia** é a média desde a criação (views totais ÷ dias de vida); serve para comparar a velocidade entre canais.
+
+## 11. Canais por idade (74 canais, ordenados por velocidade)
+
+#### Grupo 1 — até 90 dias (14 canais)
+
+| Canal | Criado em | Idade | Inscritos | Views totais | Vídeos | Views/dia (média) | Nicho / observação |
+|---|---|---|---|---|---|---|---|
+| [How it’s built](https://www.youtube.com/channel/UCK16WkbSnp0MsJDwkwzLsIA) | 2026-11-07 | 32 d | 9,5 mil | 25,9 mi | 16 | 809,2 mil | EN · processo de fábrica c/ IA (21,3 mi num vídeo) |
+| [Desert Sprout](https://www.youtube.com/channel/UCZOvvWwc6sApQiympWT5PCQ) | 2026-11-03 | 36 d | 8,3 mil | 24,8 mi | 36 | 689,8 mil | EN · agricultura no deserto c/ IA |
+| [DRAEVORY FILMS](https://www.youtube.com/channel/UCL7x-uraux5ojN1BjzmIY_Q) | 2026-10-10 | 60 d | 67,2 mil | 31,7 mi | 28 | 528,3 mil | EN · "filme completo" de dragão c/ IA |
+| [Corazones del Viejo Oeste](https://www.youtube.com/channel/UC-JkKd0YGLEXzJTnTuNcSIg) | 2026-11-23 | 16 d | 4,3 mil | 6,6 mi | 6 | 409,6 mil | ES · romance de faroeste |
+| [Onde o Sol Dorme](https://www.youtube.com/channel/UCE24znbutvOJGKItI6xC6vQ) | 2026-11-18 | 21 d | 17,4 mil | 8,6 mi | 19 | 409,0 mil | PT · "humilharam… sem saber que era o dono" |
+| [바디코드](https://www.youtube.com/channel/UCli_ngkVT8SjHpuMJQnVa0g) | 2026-10-22 | 48 d | 22,0 mil | 9,1 mi | 40 | 190,3 mil | KR · corpo por dentro em 3D ('mesmo dia, dois caminhos'); vende e-book |
+| [Histórias Que Tocam 7777](https://www.youtube.com/channel/UCJNrKP4_CFgIooB9AqofWLQ) | 2026-09-23 | 77 d | 21,7 mil | 12,3 mi | 69 | 159,7 mil | PT · histórias emocionais |
+| [Deuce | AI Stories](https://www.youtube.com/channel/UCujux4kIOpgQGuwXDdmNbxA) | 2026-11-23 | 16 d | 9,8 mil | 2,4 mi | 17 | 148,1 mil | EN · Shorts de história motivacional c/ IA (1,9 mi num Short) |
+| [지식세이렌](https://www.youtube.com/channel/UCXVXUq9akWnE6fA06WjXSvg) | 2026-10-14 | 56 d | 4,4 mil | 5,6 mi | 17 | 99,2 mil | KR · curiosidades/história narrada (3,6 mi num vídeo de 17 min) |
+| [ひいひいじいちゃんの江戸](https://www.youtube.com/channel/UC3HHdcVxBq6cvk96QAtZlDg) | 2026-10-15 | 55 d | 10,7 mil | 5,0 mi | 8 | 90,3 mil | JP · vida cotidiana no período Edo, imagens IA + voz sintética (declarado) |
+| [こっちを選んだら【人生漫画】](https://www.youtube.com/channel/UCg5XjslYSVq2Vj-0uvEmAOg) | 2026-09-26 | 74 d | 6,8 mil | 5,8 mi | 21 | 78,9 mil | JP · 'e se escolhesse isso': dinheiro/trabalho em mangá c/ IA (declarado) |
+| [ジオレンズ](https://www.youtube.com/channel/UCLOQw6HvijZvUfq6rBWzlcg) | 2026-10-12 | 58 d | 7,3 mil | 4,5 mi | 23 | 78,0 mil | JP · geografia com dados/mapas 3D |
+| [Ordnung wie in Japan](https://www.youtube.com/channel/UCscZHbufEi9xMLG81lwjenQ) | 2026-10-01 | 69 d | 38,6 mil | 5,2 mi | 60 | 75,4 mil | DE · público 60+ |
+| [外国人目線のニッポン](https://www.youtube.com/channel/UC_AAMICBcVcE0VPgEA-cttw) | 2026-09-10 | 90 d | 12,3 mil | 6,6 mi | 41 | 73,7 mil | JP · 'reação de estrangeiros ao Japão' |
+
+#### Grupo 2 — 91 a 180 dias (até 6 meses) (14 canais)
+
+| Canal | Criado em | Idade | Inscritos | Views totais | Vídeos | Views/dia (média) | Nicho / observação |
+|---|---|---|---|---|---|---|---|
+| [DramaMuse](https://www.youtube.com/channel/UCMJu0JryoBwrKqROnZ2BK1w) | 2026-08-25 | 106 d | 141,0 mil | 41,3 mi | 140 | 389,8 mil | EN · drama de 2h22 (14 mi num vídeo) |
+| [AayuNexHQ](https://www.youtube.com/channel/UCaQzIq3mnVFNen22ZHsQ4tw) | 2026-07-20 | 142 d | 66,4 mil | 48,9 mi | 4 | 344,0 mil | IN · 29,1 mi num vídeo |
+| [Prodexa](https://www.youtube.com/channel/UCsQhkQja1NMIPxpzF-XQ46Q) | 2026-06-17 | 175 d | 14,6 mil | 33,1 mi | 120 | 188,9 mil | EN · processo/produção |
+| [NULL HOUR](https://www.youtube.com/channel/UCKQ4qZ6izMf6y_nOMZIVOUw) | 2026-06-12 | 180 d | 67,1 mil | 33,9 mi | 6 | 188,4 mil | EN · ficção/terror |
+| [CozyVerseAI](https://www.youtube.com/channel/UC82-zRxmAx0KRVDQz7m-8PA) | 2026-07-26 | 136 d | 51,7 mil | 21,6 mi | 106 | 158,7 mil | EN · vida aconchegante estilo Ghibli/ASMR |
+| [Reino Perdido](https://www.youtube.com/channel/UChXfr6u0G4E9Y6WKq9JT-cw) | 2026-07-25 | 137 d | 29,1 mil | 21,4 mi | 42 | 156,6 mil | PT · documentário de pré-história ~1h |
+| [Unlocked Diary](https://www.youtube.com/channel/UCmzEn4-mCCvBzvEuNjPteeA) | 2026-06-29 | 163 d | 103,0 mil | 23,2 mi | 18 | 142,5 mil | EN · drama de vingança (17,5 mi) |
+| [factory 한국](https://www.youtube.com/channel/UC80VvR9kab84pJNCT56Gpvg) | 2026-08-17 | 114 d | 6,7 mil | 13,1 mi | 91 | 115,2 mil | KR · 'como é feito' em fábrica (3,9 mi num vídeo) |
+| [VeylornStudios](https://www.youtube.com/channel/UCj7qkU6M_ZIEwV2OSuyoQyg) | 2026-06-26 | 166 d | 77,5 mil | 15,8 mi | 5 | 95,0 mil | (nicho não conferido) |
+| [GK Hindi Stories 1m](https://www.youtube.com/channel/UCaQDcHXSF3-Yfj3zgfZEtZg) | 2026-06-10 | 182 d | 31,9 mil | 17,0 mi | 20 | 93,3 mil | HI · história moral/emocional de 40 min |
+| [truth strike stories ](https://www.youtube.com/channel/UCTNbBlnlGbDeU1yUzGxcirQ) | 2026-07-22 | 140 d | 33,0 mil | 11,8 mi | 15 | 84,1 mil | EN · histórias/drama |
+| [こころのクセ図鑑](https://www.youtube.com/channel/UCSC-fLRJIL-uVVrnetVVhzA) | 2026-08-17 | 114 d | 18,3 mil | 7,3 mi | 80 | 64,3 mil | JP · PSICOLOGIA do dia a dia ('por que eu penso assim?') ⭐ |
+| [日本に生まれてよかった](https://www.youtube.com/channel/UCvg92qcOeJS_z0EJSyddQ_A) | 2026-07-22 | 140 d | 2,1 mil | 4,5 mi | 10 | 32,3 mil | JP · reação de estrangeiros (4 mi num vídeo, 2 mil inscritos) |
+| [Kluger Klaus](https://www.youtube.com/channel/UCTtUTxdYoeNFpyECLBRPL1w) | 2026-08-13 | 118 d | 2,5 mil | 1,5 mi | 82 | 12,5 mil | DE · psicologia (1 mi num vídeo, 3778x) |
+
+#### Grupo 3 — 6 a 12 meses (16 canais)
+
+| Canal | Criado em | Idade | Inscritos | Views totais | Vídeos | Views/dia (média) | Nicho / observação |
+|---|---|---|---|---|---|---|---|
+| [GHIBLI STYLE STUDIO ](https://www.youtube.com/channel/UCKEgGVjIthScLwhgJoxN6aQ) | 2026-05-17 | 206 d | 279,0 mil | 165,6 mi | 61 | 804,0 mil | EN · vila estilo Ghibli/ASMR (47,4 mi num vídeo) |
+| [Um Documentário](https://www.youtube.com/channel/UCcK9yDz5INb1Q9Tw82ICeVQ) | 2026-04-11 | 242 d | 152,0 mil | 57,9 mi | 40 | 239,4 mil | PT · documentários ~1h |
+| [경제상담소](https://www.youtube.com/channel/UCmTSPV37cO8PKo1Vg8KGIuw) | 2026-05-19 | 204 d | 52,3 mil | 39,5 mi | 127 | 193,5 mil | KR · economia/tecnologia do país explicada |
+| [Dentro das Fábricas +](https://www.youtube.com/channel/UCVhJYKnNijFN6xxMSKmMbAw) | 2026-02-10 | 302 d | 59,1 mil | 40,8 mi | 159 | 135,2 mil | PT · "como é feito" |
+| [Miralex](https://www.youtube.com/channel/UCww4N8x1zKCAj_ChXaldaTA) | 2026-03-20 | 264 d | 102,0 mil | 35,2 mi | 96 | 133,4 mil | PT · histórias/documentário |
+| [Causality](https://www.youtube.com/channel/UC0w1d6Hny6WWtrq8nASNKSA) | 2026-05-15 | 208 d | 97,8 mil | 17,7 mi | 7 | 85,2 mil | EN · ficção científica |
+| [Inside The Process](https://www.youtube.com/channel/UCgbKWnjG0YWxYNdR_iOUp4w) | 2026-05-23 | 200 d | 10,1 mil | 16,9 mi | 91 | 84,6 mil | EN · processo de fábrica |
+| [Itihaas Ki Kahani 100](https://www.youtube.com/channel/UCWvxRZVNjp84I-WCrWD-KRA) | 2026-04-09 | 244 d | 33,5 mil | 19,3 mi | 22 | 79,3 mil | HI · 'como viviam há 100 anos' (14 mi num vídeo) |
+| [RP Story](https://www.youtube.com/channel/UCUA681VJqQ54d88i5wf93Ow) | 2025-12-24 | 350 d | 45,8 mil | 26,1 mi | 12 | 74,5 mil | HI · 'madrasta casou a filha com mendigo… era bilionário' (19,5 mi) |
+| [AI Kanchan](https://www.youtube.com/channel/UCVMsxTictR3Z3X0ALoZeLCA) | 2026-01-20 | 323 d | 43,6 mil | 18,7 mi | 28 | 57,8 mil | HI · drama familiar c/ IA (declarado) |
+| [Échos d'Afrique](https://www.youtube.com/channel/UCDd_M_WwaciWUpt3wFVSrHw) | 2026-04-27 | 226 d | 59,8 mil | 12,5 mi | 53 | 55,2 mil | FR · filme africano de 50–60 min c/ IA; vende curso |
+| [Novela Encantada](https://www.youtube.com/channel/UCcrnp_sPJpS_A92vmrzBkMQ) | 2026-03-06 | 278 d | 6,2 mil | 14,1 mi | 43 | 50,8 mil | ES · novela |
+| [Contos da Vovó](https://www.youtube.com/channel/UCDRAdw-lIJksTlb50X5G57g) | 2026-02-18 | 294 d | 42,3 mil | 12,1 mi | 23 | 41,2 mil | PT · contos |
+| [Umbral del Saber](https://www.youtube.com/channel/UCUF0syA8GowVcqZIoyBsD0Q) | 2026-01-19 | 324 d | 34,9 mil | 13,1 mi | 30 | 40,4 mil | ES · conhecimento/história |
+| [さゆり【年金・給付金】](https://www.youtube.com/channel/UC1i2e8hN7pP31pu1ECU4ptQ) | 2026-04-28 | 225 d | 81,4 mil | 8,7 mi | 32 | 38,6 mil | JP · APOSENTADORIA/benefícios p/ 60+, voz e imagem IA (declarado) ⭐ |
+| [HISTOIRE](https://www.youtube.com/channel/UCMtIwMotXj1QTq5vOGlUnpw) | 2026-02-17 | 295 d | 43,6 mil | 4,3 mi | 85 | 14,4 mil | FR · drama 'volta milionário e descobre…' 1h |
+
+#### Grupo 4 — 12 a 24 meses (17 canais)
+
+| Canal | Criado em | Idade | Inscritos | Views totais | Vídeos | Views/dia (média) | Nicho / observação |
+|---|---|---|---|---|---|---|---|
+| [Crops the Desert](https://www.youtube.com/channel/UCZALJS4lnY0otAkOMURIpQg) | 2025-09-27 | 438 d | 39,7 mil | 71,5 mi | 264 | 163,3 mil | EN · agricultura no deserto (71,5 mi views) |
+| [Ecos Salvajes](https://www.youtube.com/channel/UCOpJC_RpFol80d5onufkEDw) | 2025-10-06 | 429 d | 71,7 mil | 40,5 mi | 203 | 94,5 mil | ES · natureza |
+| [Neural Pictures](https://www.youtube.com/channel/UCS97ctTfb7CxQvUGCAfbu2g) | 2025-02-07 | 670 d | 76,1 mil | 50,6 mi | 12 | 75,5 mil | EN · filmes IA |
+| [Fábricas del Mundo](https://www.youtube.com/channel/UCYPSNF4KA4-dsCCNH4y9R6A) | 2025-11-24 | 380 d | 45,2 mil | 26,7 mi | 195 | 70,3 mil | ES · "como é feito" |
+| [Unknowns Kitchen 101](https://www.youtube.com/channel/UCT3-RGcNNYR-E9pSBk4YSMA) | 2025-11-15 | 389 d | 40,8 mil | 26,1 mi | 313 | 67,1 mil | EN · cozinha |
+| [Deen Stories TV](https://www.youtube.com/channel/UCqsXuC1vnxjCMaEyllKwSDA) | 2025-04-05 | 613 d | 259,0 mil | 31,4 mi | 19 | 51,2 mil | EN · histórias religiosas |
+| [Mini Novelas TV](https://www.youtube.com/channel/UCe5kTW-8_dmWWqEMj0F_gqA) | 2025-09-23 | 442 d | 17,6 mil | 13,6 mi | 35 | 30,7 mil | ES · novelas |
+| [ANKAHI DASTA](https://www.youtube.com/channel/UC8CcpfBe8rR-vjVGs5oNK4g) | 2025-07-08 | 519 d | 37,2 mil | 14,6 mi | 33 | 28,0 mil | HI · romance 1h12 |
+| [Zark Novelas](https://www.youtube.com/channel/UC0HnZs2MDYLBPOCdr1syHBQ) | 2025-11-07 | 397 d | 48,4 mil | 9,9 mi | 18 | 24,9 mil | ES · novelas |
+| [トレンドにしろ](https://www.youtube.com/channel/UCZGwUgkqy7Cpraur3xK0X4Q) | 2025-08-18 | 478 d | 35,8 mil | 10,1 mi | 86 | 21,2 mil | JP · dramas chineses DUBLADOS (⚠️ conteúdo reutilizado) |
+| [HBS 오디오드라마](https://www.youtube.com/channel/UCNBKlNB_4htQhdIdz0BXCqw) | 2025-03-24 | 625 d | 34,9 mil | 11,8 mi | 181 | 18,9 mil | KR · AUDIODRAMA familiar de 60 min p/ ouvir dormindo/dirigindo ⭐ |
+| [이거알아?](https://www.youtube.com/channel/UC70N59RtW3JqgpbDxo7tcRA) | 2025-03-23 | 626 d | 28,6 mil | 7,1 mi | 63 | 11,3 mil | KR · exercício e corpo em 3D (4,7 mi num vídeo) |
+| [Ovelhinha de Jesus](https://www.youtube.com/channel/UCLRCIrJTX6IaGUmD3y_8B1w) | 2025-05-19 | 569 d | 2,9 mil | 4,8 mi | 89 | 8,5 mil | PT · infantil religioso (⚠️ política infantil) |
+| [Wissenslabor](https://www.youtube.com/channel/UCCLgnhrXjGamh8D2uy-9fhw) | 2025-09-06 | 459 d | 4,6 mil | 3,8 mi | 35 | 8,2 mil | DE · conhecimento |
+| [Mavi CineAI](https://www.youtube.com/channel/UCHVWOAZ2cwW2KJPMlCL2r-A) | 2025-07-12 | 515 d | 36,4 mil | 4,2 mi | 7 | 8,1 mil | FR · 'órfão humilhado vira rico' 1h13 |
+| [Generation-Damals](https://www.youtube.com/channel/UCoi6jqHdZK_LiVgI3m_WW4w) | 2025-08-08 | 488 d | 8,4 mil | 3,7 mi | 29 | 7,6 mil | DE · nostalgia 60+ |
+| [Ilja](https://www.youtube.com/channel/UCv758uMo1HxMi4_PjLG0CMQ) | 2025-03-21 | 628 d | 1,4 mil | 981,0 mil | 6 | 1,6 mil | (nicho não conferido) |
+
+#### Fora do recorte — canais antigos que pivotaram para IA (13 canais)
+
+| Canal | Criado em | Idade | Inscritos | Views totais | Vídeos | Views/dia (média) | Nicho / observação |
+|---|---|---|---|---|---|---|---|
+| [Humor Latino Yeah](https://www.youtube.com/channel/UCb0zP_fUU3W8oPfwsV454uQ) | 2023-08-24 | 1203 d | 150,0 mil | 57,0 mi | 159 | 47,4 mil | ES · canal antigo que pivotou |
+| [Nightfall Drama](https://www.youtube.com/channel/UCLWaAExPB3GJRgJNW6FdMRw) | 2018-02-15 | 3219 d | 162,0 mil | 128,4 mi | 216 | 39,9 mil | EN · canal de 2018 que pivotou |
+| [Lumz Cinema](https://www.youtube.com/channel/UCCo25w2DOn9UMkg3jJW9X1w) | 2022-04-28 | 1686 d | 137,0 mil | 55,3 mi | 32 | 32,8 mil | (nicho não conferido) |
+| [Brasil 2050](https://www.youtube.com/channel/UCn3E3TcfRgaq2NNe0P88BvQ) | 2021-04-01 | 2078 d | 124,0 mil | 44,5 mi | 97 | 21,4 mil | (nicho não conferido) |
+| [Motor de la Civilización](https://www.youtube.com/channel/UCdfH7ICRtgOZN0cD9YnokuA) | 2023-05-30 | 1289 d | 39,9 mil | 24,3 mi | 44 | 18,8 mil | (nicho não conferido) |
+| [BuzzBible Español ](https://www.youtube.com/channel/UC86Ctbl0_bdGybPL1y51HEQ) | 2017-01-08 | 3622 d | 56,4 mil | 62,4 mi | 77 | 17,2 mil | (nicho não conferido) |
+| [Mira Kitchen Tips](https://www.youtube.com/channel/UCVeOmLDA8IVTTkmw1wEZRyQ) | 2018-01-15 | 3250 d | 53,6 mil | 46,2 mi | 174 | 14,2 mil | (nicho não conferido) |
+| [TIEMPO CON LA ABUELA](https://www.youtube.com/channel/UCmuVdmDVYvhvNIpihr80Rlg) | 2009-06-07 | 6394 d | 138,0 mil | 83,3 mi | 238 | 13,0 mil | (nicho não conferido) |
+| [Corações de Amor - Histórias Narradas](https://www.youtube.com/channel/UCXARMnnAb6DrkIF0qTyuFlw) | 2020-04-01 | 2443 d | 97,4 mil | 15,6 mi | 116 | 6,4 mil | (nicho não conferido) |
+| [Véu Antigo](https://www.youtube.com/channel/UCckuGd0CnrA3K1DaTx4kbpQ) | 2022-07-18 | 1605 d | 19,2 mil | 8,3 mi | 4 | 5,2 mil | PT · canal antigo que pivotou (27439x num vídeo) |
+| [ONÇA SILVESTRE - Portugal](https://www.youtube.com/channel/UCtlmkl7pemZdjBiHmtwJr3Q) | 2018-03-10 | 3196 d | 12,3 mil | 13,0 mi | 33 | 4,1 mil | (nicho não conferido) |
+| [Wertvolle Lektionen](https://www.youtube.com/channel/UCh_WqxkPyoEyHWMwDEHLVBw) | 2020-04-22 | 2422 d | 83,0 mil | 2,9 mi | 30 | 1,2 mil | (nicho não conferido) |
+| [Quelle der Gesundheit](https://www.youtube.com/channel/UCO5PpaJ0CBiS025Mb_Vi1pg) | 2022-03-07 | 1738 d | 3,9 mil | 1,8 mi | 84 | 1,1 mil | (nicho não conferido) |
+**Classificação de crescimento (pela média de views/dia):**
+- 🚀 **Explosivo** (acima de 300 mil/dia): How it's built, Desert Sprout, DRAEVORY FILMS, Corazones del Viejo Oeste, Onde o Sol Dorme, DramaMuse, AayuNexHQ.
+- 📈 **Forte** (100 a 300 mil/dia): 바디코드, Histórias Que Tocam 7777, Prodexa, NULL HOUR, CozyVerseAI, Reino Perdido, GHIBLI STYLE STUDIO, Um Documentário.
+- ✅ **Consistente** (30 a 100 mil/dia): a maioria dos canais japoneses e coreanos de explicação, como こころのクセ図鑑, さゆり e ジオレンズ.
+
+⚠️ **Importante:** a média esconde o formato real. Vários canais "explosivos" têm **1 vídeo que fez 70–80% das views**. Exemplos: AayuNexHQ tem 4 vídeos e um deles com 29 mi; How it's built tem um vídeo de 21 mi. Isso é **viral pontual**, não é garantia de canal estável.
+
+## 12. O que os vídeos virais têm em comum (padrões reais, 8 idiomas)
+
+| # | Padrão | Onde aparece (comprovado) | Exige muitas imagens? | Serve pra você? |
+|---|---|---|---|---|
+| 1 | **"Humilharam… sem saber que era o dono / bilionário"**: drama de vingança/reviravolta de 30 min a 2h | PT (Onde o Sol Dorme), FR (HISTOIRE, Mavi CineAI, Échos d'Afrique), HI (RP Story 19,5 mi, AI Kanchan), KR (정담, 참교육TV), ES | **Sim**: a maioria usa dezenas de cenas de IA | ⚠️ Só na versão **audiodrama** (padrão 5) |
+| 2 | **"Como é feito / dentro da fábrica"** com IA | EN (How it's built), KR (factory 한국), PT (Dentro das Fábricas +), ES (Fábricas del Mundo) | **Sim** | ❌ Não, pelo seu critério de 1 imagem |
+| 3 | **"Como viviam há 100 anos / no período X"** | HI (Itihaas Ki Kahani: 14 mi), JP (江戸: 4,1 mi) | Médio (10–20 imagens) | ⚠️ Possível com poucas imagens |
+| 4 | **Psicologia do cotidiano: "Por que você…? / Quem faz X na verdade é…"** | JP (こころのクセ図鑑: 2,6 mi num vídeo, 80 vídeos em 3,5 meses), DE (Kluger Klaus: 1 mi com 2,4 mil inscritos) | **Não**: funciona com 1 imagem fixa + narração | ✅ **SIM: é o seu nicho** |
+| 5 | **Audiodrama longo "para ouvir dormindo / dirigindo / cozinhando"** | KR (HBS 오디오드라마: 3,9 mi num episódio de 55 min, 181 vídeos) | **Não**: o canal se vende como *áudio* | ✅ **SIM** |
+| 6 | **Direitos / aposentadoria / benefícios explicados para 60+** | JP (さゆり: 81 mil inscritos em 7 meses, 4,2 mi num vídeo de 31 min) | **Não**: imagem fixa + infográfico simples | ✅ **SIM** (versão BR: INSS) |
+| 7 | **"E se você escolhesse isso?"**: escolhas de vida e dinheiro com números reais | JP (こっちを選んだら: 3,2 mi num vídeo, 6,7 mil inscritos) | Médio | ✅ Adaptável (puxa seu lado finanças) |
+| 8 | **"Mesmo dia, dois caminhos"**: comparação de 100 dias (corpo/hábito) | KR (바디코드, 이거알아?: 4,7 mi) | Sim (3D) | ⚠️ A ideia de **título** serve; o visual não |
+| 9 | **Playlist / música ambiente com IA** | KR (Mellow Postcard: 3,6 mi numa playlist de 2h35) | Não | ❌ Risco alto de "conteúdo inautêntico" |
+| 10 | **Música infantil com IA** | FR (KidiMots 7,3 mi; zaliboum 3548x), HI | — | ❌ RPM baixíssimo e regras de conteúdo infantil |
+
+**Padrões de título que se repetem nos 8 idiomas:**
+1. **[Pessoa desprezada] + [ato de humilhação] + "sem saber que…" / "até o dia em que…"**
+2. **"Por que [comportamento comum]? / Quem faz X, na verdade, é…"** (psicologia, JP e DE)
+3. **"Como [pessoas] faziam [coisa básica] sem [tecnologia de hoje]?"** (história, HI e JP)
+4. **"[Número] + [público-alvo] precisa saber: [mudança de regra/dinheiro]"** (60+, JP)
+5. **"Dois [pessoas] começaram no mesmo dia… 100 dias depois…"** (KR)
+
+## 13. Novas oportunidades descobertas na Fase 2 (pontuação 0–100)
+
+Pesos que você pediu: crescimento 20, views 15, baixa concorrência 15, facilidade com IA 15, monetização 15, escalabilidade 10, idiomas 10. **Filtro extra: dá pra fazer com 1 imagem?**
+
+| # | Micronicho (PT-BR) | Prova real (outro país) | Cresc. /20 | Views /15 | Conc. /15 | IA /15 | Monet. /15 | Escala /10 | Idiomas /10 | **Total** | 1 imagem? |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| N1 | **Psicologia do cotidiano feminino**: "Por que você se sente culpada quando descansa?" | こころのクセ図鑑 (JP), Kluger Klaus (DE) | 17 | 12 | 12 | 14 | 12 | 9 | 9 | **85** | ✅ |
+| N2 | **Audiodrama de família de 40–60 min** ("a nora que todos humilharam", "a mãe deixada de fora da viagem"), com 1 imagem + narração | HBS 오디오드라마 (KR), 피키타임즈 (KR: 4,5 mi, 33630x) | 18 | 14 | 13 | 13 | 11 | 9 | 8 | **86** | ✅ |
+| N3 | **INSS, aposentadoria e benefícios para 60+** explicados com calma | さゆり (JP: 81 mil inscritos em 7 meses) | 16 | 12 | 10 | 13 | 14 | 8 | 4 | **77** | ✅ (⚠️ exige checar cada informação: tema de "seu dinheiro") |
+| N4 | **"E se você tivesse escolhido…"**: escolhas de dinheiro e vida com números reais do Brasil | こっちを選んだら (JP) | 15 | 12 | 14 | 12 | 13 | 8 | 7 | **81** | ⚠️ (3–5 imagens) |
+| N5 | **"Como as mulheres viviam há 100 anos no Brasil"** (sem geladeira, sem máquina de lavar) | Itihaas Ki Kahani (HI: 14 mi), 江戸 (JP) | 17 | 14 | 14 | 11 | 11 | 8 | 8 | **83** | ⚠️ (10–15 imagens) |
+| N6 | **Estoicismo para a mulher sobrecarregada** (seu nicho já planejado) | The Stoic Method (Fase 1) | 16 | 12 | 9 | 14 | 12 | 9 | 9 | **81** | ✅ |
+
+### 13.1 Atualização da recomendação
+
+O dado novo **reforça e refina** o nicho que já escolhemos ("a mulher que sempre foi forte pra todo mundo"):
+
+1. **Canal principal (1 imagem):** estoicismo + **psicologia do cotidiano** (N1 + N6). O formato japonês こころのクセ図鑑 cresceu de zero a 18 mil inscritos e 7,3 mi de views em **3,5 meses** com vídeos de cerca de 10 min, títulos "Por que você…?" e imagem simples. É praticamente o seu canal antigo, sem Warren Buffett e sem rosto de famoso.
+2. **Segundo formato para testar no mesmo canal ou em um canal irmão:** **audiodrama de 40–60 min** (N2), com uma cena da "mulher forte" contada como história e uma lição estoica no final. O coreano HBS prova que "história longa para ouvir" funciona com **1 imagem**, porque o público *ouve*, não assiste.
+3. **Mantenha distância** de: música infantil com IA, playlists de música com IA, dramas dublados/reaproveitados (トレンドにしろ dubla dramas chineses = risco de "conteúdo reutilizado") e qualquer rosto ou nome de famoso (o 묵직 fez 3,7 mi usando uma celebridade = risco de personificação).
+
+### 13.2 Títulos prontos (modelados nos virais reais)
+
+**Psicologia (padrão JP/DE):**
+- "Por que você se sente culpada quando finalmente descansa? (não é preguiça)"
+- "Quem pede desculpa por tudo, na verdade, está fazendo isso…"
+- "Mulheres que acordam às 4 da manhã sem motivo costumam carregar isto"
+
+**Audiodrama (padrão KR):**
+- "Deixaram a mãe fora da viagem de família… no aeroporto ela fez um anúncio | Audiodrama 50 min"
+- "A nora que todos chamavam de 'sem graça' cantou no aniversário da sogra… e ninguém esperava | História para ouvir"
+
+**Estoicismo + cena:**
+- "Ela segurou a família inteira por 20 anos. No dia em que caiu, ninguém percebeu | Estoicismo"
+
+## 14. Limitações que continuam (honestidade)
+- **Faturamento:** nenhum canal mostra receita publicamente. Não estimei para não inventar.
+- **Ferramenta exata de IA:** o selo do YouTube não diz *qual* ferramenta. As ferramentas da seção 4 continuam sendo sugestões.
+- **Histórico de crescimento dia a dia:** usei a média desde a criação. Ainda não puxei a curva diária de cada canal, que custa créditos.
+- **Social Blade e YouTube direto:** o acesso automático foi bloqueado pelo sistema de permissões desta sessão. Não contornei o bloqueio.
+- **Créditos vidIQ:** usei cerca de 55 nesta rodada. Restam cerca de 95 até 09/01/2027.
