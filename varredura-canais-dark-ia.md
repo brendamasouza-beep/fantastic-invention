@@ -13,6 +13,7 @@
 | YouTube, YouTube Data API, Social Blade, Playboard, ViewStats | ❌ **Bloqueados pela rede deste ambiente**: youtube.com, socialblade.com, playboard.co. A API do YouTube também exige uma chave, que não temos. |
 | TubeBuddy, Google Trends | ❌ Não disponíveis aqui. |
 | Sites de notícias e estudos (Kapwing, Branzly, páginas de ajuda do Google) | ⚠️ Não abriram diretamente. Só consegui ler **resumos de busca** dessas páginas. |
+| Liberação de youtube.com e socialblade.com (09/12) | ✅ Liberados na rede do ambiente. ❌ Mas o **filtro de permissões da sessão bloqueou a leitura automática** dessas páginas. |
 
 **Consequência:** a ficha completa de 23 campos por canal **não foi preenchida para a maioria dos canais**. Onde falta dado, está escrito **"Não identificado"**. **Nenhum número foi inventado.** Quando um número vem de uma única fonte de terceiros, está marcado com ⚠️.
 
@@ -105,6 +106,19 @@
 | **Bandar Apna Dost** | Índia | **2,07 bi de views, 2,76 mi de inscritos** (dez/2025) | Não identificado | Macaco de IA em situações cômicas → A | Estudo Kapwing |
 | **Three Minutes Wisdom** | Coreia do Sul | Receita **estimada** em ~US$ 4,04 mi/ano | Não identificado | Vídeos curtos de IA → A/B | Estudo Kapwing (**estimativa, não comprovada**) |
 | **CuentosFacianantes** | Espanha / ES | 5,9 mi de inscritos, 1,2 bi de views | Não identificado | Histórias com IA → A. **Canal DELETADO pelo YouTube.** | ARY News ⚠️ |
+
+### 2.4 Achados adicionais (busca de 09/12/2026)
+| Canal | Link | Dado | Evidência de IA | Categoria |
+|---|---|---|---|---|
+| **Sleepless Historian** | youtube.com/@SleeplessHistorianOfficial | ⚠️ ~**716 mil inscritos, 377 vídeos**, vídeo mais visto com ~**4,3 mi** de views (guia Starbelo) | Reportagem da **404 Media (03/09/2025)** apontou o canal como gerado por IA, mas é avaliação do repórter; o canal não declarou | **B** (forte indício) |
+| **Boring History Secrets** | youtube.com/@BoringHistorySecrets | Inscritos não identificados | ✅ **O próprio canal declara** que os vídeos são "reconstrução visual gerada por IA" | **A/B** (comprovado pelo próprio canal) |
+| **Boring History for Sleep** (playlist "Full Episodes") | youtube.com/playlist?list=PLDeHHnox4lQI | Histórias calmas de 1h | ✅ A descrição informa **voz de IA e todas as imagens geradas por IA** | **A** (comprovado pelo próprio canal) |
+| **Boring Sleeping Stories**, **Boring History to Sleep To**, **Really Boring History** | @BoringSleepingStories, @BoringHistory2Sleep, channel/UCyKpBUKkUjDamW6FZqQlDJA | Não identificado | Não identificado | D |
+| **Super Cat League** | Não identificado | ⚠️ **4,21 mi de inscritos**, animais de IA. **Removido ou esvaziado na limpeza de jan/2026** | Conteúdo de animais de IA | **A**, e foi punido |
+
+**Sinal de mercado (Vuela, rastreador semanal de Shorts de IA ⚠️):** nos últimos 60 dias, **5 Shorts de IA de canais com menos de 30 mil inscritos passaram de 200 mil views**. Ou seja, canais pequenos ainda conseguem estourar.
+
+**Conclusão dos achados:** o formato **"história chata/calma para dormir + voz de IA + imagens de IA"** é o mais bem documentado. Ele tem canal grande (~716 mil), canais que declaram abertamente o uso de IA e muitos clones novos. **A concorrência em inglês é alta.** A oportunidade está em levar esse formato para **outro idioma** (PT, ES, DE) ou para um **micronicho** dentro dele (por exemplo, história das mulheres, história do Brasil, folclore).
 
 ---
 
