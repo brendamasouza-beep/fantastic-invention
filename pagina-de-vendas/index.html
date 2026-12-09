@@ -19,7 +19,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 'Manrope',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;color:var(--ink);line-height:1.05;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
 h1{font-size:clamp(40px,6vw,72px)}
 h2{font-size:clamp(34px,4.6vw,54px)}
@@ -74,7 +74,7 @@ p{margin:0 0 16px}
 .sand{background:var(--sand)}
 .pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin:44px 0 0;align-items:end}
 .pages figure{margin:0}
-.pages img{width:100%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px rgba(60,40,20,.12)}
+.pages img{width:100%;aspect-ratio:210/297;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px rgba(60,40,20,.12)}
 .pages figcaption{font-size:13.5px;color:var(--mute);margin-top:12px}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-top:56px;border-top:1px solid #d9cfc3}
 .list div{padding:20px 0;border-bottom:1px solid #d9cfc3}
@@ -102,7 +102,7 @@ p{margin:0 0 16px}
 .offer .cover{max-width:360px;margin:0 auto;box-shadow:0 30px 60px rgba(0,0,0,.4)}
 .items{list-style:none;padding:0;margin:26px 0;border-top:1px solid rgba(255,255,255,.16)}
 .items li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:16px}
-.items li span:last-child{color:#b8ada2;white-space:nowrap}
+.items li span:first-child{flex:1 1 auto}.items li span:last-child{color:#b8ada2;white-space:nowrap;flex:none}
 .price{display:flex;align-items:baseline;gap:14px;margin:10px 0 22px;flex-wrap:wrap}
 .price .val{font-family:'Instrument Serif',serif;font-size:clamp(60px,8vw,88px);line-height:1;color:#fff;white-space:nowrap}
 .price .val small{font-size:.4em;margin-right:4px}
@@ -167,7 +167,7 @@ footer a{color:var(--txt)}
     <div><b>40</b>atividades com o que há em casa</div>
     <div><b>6</b>momentos do dia cobertos</div>
    </div>
-   <a class="btn clay cta" href="#oferta">Quero o plano por R$ 37</a>
+   <a class="btn clay cta" href="#oferta">Quero o plano</a>
    <p class="note">E-book em PDF · acesso imediato no seu e-mail · garantia de 7 dias</p>
   </div>
   <div class="pic"><img src="img/f1.jpg" alt="Criança brincando sozinha com massinha na mesa da cozinha enquanto a mãe cozinha ao fundo" width="1100" height="825"></div>
@@ -231,19 +231,19 @@ footer a{color:var(--txt)}
  <div class="wrap">
   <div class="narrow">
    <span class="eyebrow">O que você recebe</span>
-   <h2>Um e-book de 25 páginas, ilustrado, para ler no celular ou imprimir.</h2>
+   <h2>Um e-book de 25 páginas, com fotos, para ler no celular ou imprimir.</h2>
   </div>
   <div class="pages">
-   <figure><img src="img/capa.jpg" alt="Capa do e-book" width="560" height="792" loading="lazy"><figcaption>Capa</figcaption></figure>
-   <figure><img src="img/plano.jpg" alt="Página do plano de 21 dias" width="660" height="934" loading="lazy"><figcaption>O plano de 21 dias</figcaption></figure>
-   <figure><img src="img/miolo.jpg" alt="Página com atividades ilustradas" width="661" height="935" loading="lazy"><figcaption>Atividades ilustradas</figcaption></figure>
-   <figure><img src="img/imprimivel.jpg" alt="Página para imprimir com o marcador dos 21 dias" width="660" height="934" loading="lazy"><figcaption>Páginas para imprimir</figcaption></figure>
+   <figure><img src="img/capa.jpg" alt="Capa do e-book" width="700" height="990" loading="lazy"><figcaption>Capa</figcaption></figure>
+   <figure><img src="img/plano.jpg" alt="Página do plano de 21 dias" width="700" height="990" loading="lazy"><figcaption>O plano de 21 dias</figcaption></figure>
+   <figure><img src="img/miolo.jpg" alt="Página com atividades e fotos" width="700" height="990" loading="lazy"><figcaption>As 40 atividades</figcaption></figure>
+   <figure><img src="img/imprimivel.jpg" alt="Página para imprimir com o marcador dos 21 dias" width="700" height="990" loading="lazy"><figcaption>Páginas para imprimir</figcaption></figure>
   </div>
   <div class="list">
    <div><b>Por que a tela entra</b><span>Os 6 momentos em que ela aparece e como enxergar os seus.</span></div>
    <div><b>A regra dos 20 minutos</b><span>6 princípios para a criança brincar sem precisar de você.</span></div>
    <div><b>O plano de 21 dias</b><span>Uma tarefa curta por dia. Na primeira semana, você não tira nada.</span></div>
-   <div><b>40 atividades ilustradas</b><span>Cozinha, banho, trabalho, fim do dia, esperas e refeição.</span></div>
+   <div><b>40 atividades com fotos</b><span>Cozinha, banho, trabalho, fim do dia, esperas e refeição.</span></div>
    <div><b>Roteiro da refeição sem tela</b><span>7 passos para a criança comer sem o desenho ligado.</span></div>
    <div><b>Quando a criança protesta</b><span>O que dizer no lugar de brigar, e o que esperar.</span></div>
    <div><b>Combinado da família</b><span>Um texto pronto para conversar com o pai ou a avó.</span></div>
@@ -292,14 +292,14 @@ footer a{color:var(--txt)}
 
 <section class="band offer" id="oferta">
  <div class="wrap split">
-  <img class="cover" src="img/capa.jpg" alt="Capa do e-book Menos Tela, Mesmo Sem Rede de Apoio" width="560" height="792" loading="lazy">
+  <img class="cover" src="img/capa.jpg" alt="Capa do e-book Menos Tela, Mesmo Sem Rede de Apoio" width="700" height="990" loading="lazy">
   <div>
    <span class="eyebrow" style="color:#b8ada2">Acesso imediato</span>
    <h2>Comece hoje, no seu ritmo.</h2>
    <ul class="items">
     <li><span>E-book "Menos Tela, Mesmo Sem Rede de Apoio"</span><span>25 páginas</span></li>
     <li><span>Plano de 21 dias com tarefa diária</span><span>incluso</span></li>
-    <li><span>40 atividades ilustradas</span><span>incluso</span></li>
+    <li><span>40 atividades com fotos</span><span>incluso</span></li>
     <li><span>Roteiros: refeição, protesto e família</span><span>incluso</span></li>
     <li><span>3 páginas para imprimir</span><span>incluso</span></li>
    </ul>
@@ -328,7 +328,7 @@ footer a{color:var(--txt)}
   <details><summary>É um livro físico?</summary><p>Não, é um e-book em PDF. Você lê no celular, no computador ou imprime as páginas que quiser.</p></details>
   <details><summary>Isso substitui o pediatra?</summary><p>Não. O material trata de rotina e brincadeira. Se você nota atraso na fala, pouco contato visual ou outra coisa que te preocupe, converse com o pediatra.</p></details>
  </div>
- <div class="center" style="text-align:center;margin-top:40px"><a class="btn clay cta" href="#oferta">Quero o plano por R$ 37</a></div>
+ <div class="center" style="text-align:center;margin-top:40px"><a class="btn clay cta" href="#oferta">Quero o plano</a></div>
 </section>
 
 <footer>
@@ -337,7 +337,7 @@ footer a{color:var(--txt)}
  <p><a href="#">Política de privacidade</a> · <a href="#">Termos de uso</a> · <a href="#">Contato</a></p>
 </footer>
 
-<div class="sticky" id="sticky"><div class="p">R$ 37<small>PDF · acesso imediato</small></div><a class="btn clay cta" href="#oferta">Quero o plano</a></div>
+<div class="sticky" id="sticky"><div class="p">Menos Tela<small>Plano de 21 dias · PDF</small></div><a class="btn clay cta" href="#oferta">Quero o plano</a></div>
 
 <script>
 {
