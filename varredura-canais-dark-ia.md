@@ -1,0 +1,291 @@
+# Varredura internacional — canais dark com IA (Fase 1)
+
+**Data da coleta:** dados do vidIQ coletados em **03/12/2026**; buscas na web feitas em **09/12/2026**.
+**Status:** Fase 1 entregue, ainda **incompleta**. Leia a seção 0 antes do resto.
+
+---
+
+## 0. Limitações desta varredura (o que eu não consegui fazer)
+
+| Fonte pedida | Situação |
+|---|---|
+| vidIQ | ✅ Usado em 03/12. ❌ **Créditos zerados** (0 de 150). Renovam em **16/12/2026**. |
+| YouTube, YouTube Data API, Social Blade, Playboard, ViewStats | ❌ **Bloqueados pela rede deste ambiente**: youtube.com, socialblade.com, playboard.co. A API do YouTube também exige uma chave, que não temos. |
+| TubeBuddy, Google Trends | ❌ Não disponíveis aqui. |
+| Sites de notícias e estudos (Kapwing, Branzly, páginas de ajuda do Google) | ⚠️ Não abriram diretamente. Só consegui ler **resumos de busca** dessas páginas. |
+
+**Consequência:** a ficha completa de 23 campos por canal **não foi preenchida para a maioria dos canais**. Onde falta dado, está escrito **"Não identificado"**. **Nenhum número foi inventado.** Quando um número vem de uma única fonte de terceiros, está marcado com ⚠️.
+
+**Para completar (Fase 2):** em 16/12, com os créditos renovados, rodar `vidiq_channel_stats` (dá data de criação e histórico diário) e `vidiq_channel_videos` nos canais da seção 2. Outra opção é liberar youtube.com e socialblade.com na rede do ambiente.
+
+**Legenda de evidência:**
+- ✅ **Verificado**: dado de ferramenta de métrica (vidIQ) com data.
+- ⚠️ **Fonte única de terceiros**: blog, imprensa ou agregador. Não confirmado de forma independente.
+- 💭 **Hipótese**: minha inferência a partir de padrões. Não é dado.
+
+**Classificação de uso de IA (pedida no item 1):**
+- **A**: praticamente 100% IA
+- **B**: predominantemente IA
+- **C**: híbrido
+- **D**: uso de IA não comprovado
+
+> Atenção: o vidIQ marca alguns vídeos como "AI-labeled". Esse selo vem do **rótulo de conteúdo alterado ou sintético do próprio YouTube**, que também cobre uso parcial de IA (por exemplo, só imagens de apoio). Ele é **evidência de algum uso de IA**, não de que o canal seja 100% IA.
+
+---
+
+## 1. Resumo executivo (para o investidor com pressa)
+
+1. **O modelo que mais se repete com dados verificados:** vídeo **longo (30 min a 4h+)**, **narração calma**, **imagem estática ou quase estática**, tema de **autoajuda, estoicismo ou histórias para dormir**, em **inglês**. Canais com menos de 6 meses chegam a dezenas ou centenas de milhares de views por vídeo. Exemplo verificado: **The Stoic Method**, que tinha **3 meses, 5,7 mil inscritos e 1,37 milhão de views** em 03/12/2026.
+2. **O que mais cresce em escala absoluta são Shorts com personagens de IA** (animais falantes, "microdramas" de gatos, macaco cômico). Esse também é **o formato mais punido** pelo YouTube: houve canais com milhões de inscritos deletados ou desmonetizados (⚠️).
+3. **Geografia:** pelo estudo da Kapwing (dados de out/2025), **Coreia do Sul, Paquistão, EUA, Espanha e Brasil** concentram os canais de "AI slop" mais vistos. Isso confirma que o formato viaja entre idiomas.
+4. **Risco regulatório crescente:** a regra de "conteúdo inautêntico" (jul/2025) e, segundo fontes de terceiros ⚠️, **exigências maiores para o Programa de Parcerias a partir de 01/02/2027** tornam **originalidade e valor editorial** o principal ativo de longo prazo.
+5. **Melhor relação risco/retorno para você:** formatos de **narração longa com roteiro autoral e visual simples**, em **inglês e espanhol** (para escala) e **português** (para o seu infoproduto). Veja o ranking na seção 13.
+
+---
+
+## 2. Canais encontrados
+
+### 2.1 Grupo 1 — criados nos últimos 90 dias (data de criação verificada)
+
+#### The Stoic Method — ✅ verificado (vidIQ, 03/12/2026)
+| Campo | Dado |
+|---|---|
+| Link | youtube.com/channel/UCXuu55SYXtmBkOoDoaxYAsQ |
+| País / idioma | EUA / inglês |
+| Criação / idade | **29/08/2026**, cerca de 3 meses |
+| Inscritos / views / vídeos | **5.700 / 1.369.989 / 38** |
+| Frequência | Setembro: cerca de 1 vídeo por dia (27 no 1º mês). Depois, mais lenta. |
+| Nicho / micronicho | Desenvolvimento pessoal / estoicismo aplicado a emoções e relacionamentos |
+| Formato | Longo (30 min a 4h32) |
+| Vídeo mais visto | "JUST ONE NIGHT AND YOU'LL NEVER BE THE SAME AGAIN! — Stoicism to Reprogram Your Mind Overnight" — youtube.com/watch?v=agj82Cr5F_k — **156,9 mil views**, publicado em **15/10/2026**, duração 4h32 |
+| Média dos últimos 10 vídeos | Não identificado (sem créditos) |
+| Crescimento | De 12 mil para 116 mil views entre 25/09 e 02/10. Em outubro, de 20 a 60 mil views por dia e 100 a 150 inscritos por dia. Em novembro, cerca de 10 mil views por dia. |
+| Evidência de IA | 💭 A narração da transcrição é muito uniforme (com marcações [music] contínuas) e as thumbnails seguem um molde padronizado de estátua. **Não há rótulo de IA confirmado.** → **Categoria D** (hipótese: B) |
+| Alerta | Os vídeos no ar caíram de **63 para 35** entre 28/10 e 06/11. Pode ter sido limpeza feita pelo dono ou remoção pelo YouTube. Não identificado. |
+| Classificação de crescimento | **Excepcional** (para a idade) |
+
+### 2.2 Canais pequenos com vídeos muito acima da média (vidIQ, 03/12/2026) — data de criação **não identificada**
+"Acima da média" significa quantas vezes o vídeo superou a média do próprio canal.
+
+| Canal | País/idioma | Inscritos | Vídeo de destaque | Views | Acima da média | Publicado | IA |
+|---|---|---|---|---|---|---|---|
+| Stoic Philosophy Rules | EUA/EN | 1,2 mil | Become UNRECOGNIZABLE in 30 Days (8 Stoic Habits) — watch?v=Xyl0GkksWxI | 24 mil | **165x** | 31/07/2026 | Rótulo de IA ✅ → B/C |
+| STOIC MIND REWIRE | EUA/EN | 1,2 mil | Everything Falls Into Place When You Master These 7 Stoic Truths — watch?v=PuP5QQ2Y-cw | 10,1 mil | **147x** | 15/08/2026 | D |
+| Sleep Stories for Restful Nights | EUA/EN | 13,6 mil | Moonlight, Coffee & a Paris Bakery Cat — watch?v=AdLoto7j8jI | 21,7 mil | **443x** | 15/09/2026 | D |
+| Stoicism Codes | EUA/EN | 2,9 mil | How To Force Your Brain To Crave Doing Hard Things — watch?v=1sjyWS7N1oU | 9,8 mil | 41x | 21/09/2026 | Rótulo de IA ✅ |
+| Iron Mind Stoic | EUA/EN | 1,2 mil | 8 Self-Care Stoic Habits To LOVE YOURSELF — watch?v=jsFAYMyjXXc | 7,7 mil | 36x | 12/11/2026 | Rótulo de IA ✅ |
+| Stoic Everyday | EUA/EN | 2,9 mil | Talk to Yourself Like This and Your Life Will Change (2h13) — watch?v=HXIIYZIhoRw | 15,5 mil | 17x | 28/11/2026 | Rótulo de IA ✅ |
+| Stoic Secret | EUA/EN | 4,7 mil | Everything Falls Into Place When You Learn These 7 Stoic Truths — watch?v=3Tf9a1vRxzI | 37,3 mil | 15x | 24/09/2026 | Rótulo de IA ✅ |
+| Stoic Pure Wisdom | PK/EN | 1,9 mil | MASTER YOURSELF FIRST — watch?v=G9HINTS_Ovg | 41,1 mil | 4,5x | 25/09/2026 | Rótulo de IA ✅ |
+| Racional Estoico | BR/PT | 2 mil | A CALMA QUE OBRIGA AS PESSOAS A TE RESPEITAREM — watch?v=wACQ7cdMjyw | 15,9 mil | **56x** | 05/10/2026 | Rótulo de IA ✅ |
+| Horizonte Humano | BR/PT | 1,7 mil | Hábitos do estoicismo que aumentam seu poder de atração — watch?v=vUyQyexwZsI | 21,5 mil | 24x | 25/06/2026 | D |
+| Aprendizado Estoico | BR/PT | 6,5 mil | Pare de ser bonzinho e comece a ser inteligente — watch?v=e8VBj9IUang | 10,1 mil (em 3 dias) | 13x | 29/11/2026 | D |
+| Mente Oculta | BR/PT | 14,5 mil | O que o estoicismo ensina sobre seu valor depois de uma rejeição (1h08) — watch?v=u4nY6wGAAqY | 43 mil | 6,4x | 10/07/2026 | Rótulo de IA ✅ |
+| Sleep Dude | EUA/EN | 230 | How Passengers Sleep When Their Train Is Stuck in a Snowdrift — watch?v=UtzCPNFQ_NM | 4,3 mil | 10x | 29/10/2026 | Rótulo de IA ✅ |
+| Boquenilce Receitas Oficial | BR/PT | 8,1 mil | Compilado de historinhas da Boquenilce — watch?v=rLVVfHFfPIE | **662,9 mil** | 23x | 02/11/2026 | Rótulo de IA ✅ → personagem de IA |
+| Doce História | BR/PT | 20,7 mil | Histórias com Glow Up — watch?v=xJ9uaVXw18g | 309 mil | 4,8x | 29/06/2026 | D (visual de vídeos de terceiros, possivelmente híbrido C) |
+| Ed Nerd Reacts | BR/PT | 7 mil | FROM (Origem) — a história completa em um vídeo (1h56) — watch?v=58TXbLd5xTA | 110 mil | **39x** | 06/07/2026 | D (⚠️ resumo de série: risco de direitos autorais) |
+
+**Shorts do nicho elétrico** (útil para o seu marido; não é IA):
+
+| Canal | Inscritos | Vídeo | Views | Acima da média |
+|---|---|---|---|---|
+| Marcus Vinnícius | 1,3 mil | Chuveiro de 7.500W com disjuntor de 20A? Entenda o perigo! | 151 mil | 275x |
+| Eletrocutando Manutenção | 18 mil | Como instalar um wallbox | 128 mil | 120x |
+
+### 2.3 Grupos 2 a 4 (até 24 meses) — fontes de terceiros ⚠️ (não verificadas)
+| Canal | País | Dado reportado | Idade reportada | Formato e IA | Fonte |
+|---|---|---|---|---|---|
+| **Secret Lives of Ancient Humans** | Não identificado | ~**68 mil inscritos, 49 vídeos, 8,07 mi de views** | "cerca de 5 meses" (blog, sem data exata) | Documentário narrado de pré-história / vida antiga. 💭 Provável B (imagens geradas). | SocialCounts + blog |
+| **Casual Finance** | Não identificado | ~**410 mil inscritos** | Criado em **jul/2025** | Finanças explicadas sem rosto. IA não identificada → D | Branzly (via resumo de busca) |
+| **Mack** e **Axen** | Não identificado | **Mais de 60 mil inscritos** cada | Criados na **primavera de 2026** | Não identificado | Blog de terceiros |
+| **NYKentertain** | Não identificado | ~**1,5 bi de views** | Criado em **abr/2025** | Não identificado | Blog de terceiros |
+| **Jacksons AI** | Não identificado | **61,4 mil inscritos** | ~0,8 ano | Tecnologia / IA | Falconvid (vende ferramentas) |
+| **SuperCatPapa** | China / global | **Mais de 2 mi de inscritos**, vídeo com mais de 150 mi de views | Não identificado | **Microdrama de gatos 100% IA → A** | Woshipm (fonte única) |
+| **Bandar Apna Dost** | Índia | **2,07 bi de views, 2,76 mi de inscritos** (dez/2025) | Não identificado | Macaco de IA em situações cômicas → A | Estudo Kapwing |
+| **Three Minutes Wisdom** | Coreia do Sul | Receita **estimada** em ~US$ 4,04 mi/ano | Não identificado | Vídeos curtos de IA → A/B | Estudo Kapwing (**estimativa, não comprovada**) |
+| **CuentosFacianantes** | Espanha / ES | 5,9 mi de inscritos, 1,2 bi de views | Não identificado | Histórias com IA → A. **Canal DELETADO pelo YouTube.** | ARY News ⚠️ |
+
+---
+
+## 3. Padrões do crescimento (o que os vencedores têm em comum)
+
+| Padrão | Evidência |
+|---|---|
+| **1 vídeo viral "abre" o canal** e depois o algoritmo distribui o catálogo | The Stoic Method: views multiplicadas por 10 em uma semana ✅ |
+| **Muito volume no início** (achar o vídeo vencedor por tentativa) | 27 vídeos no 1º mês ✅. **Também é o que atrai punição.** |
+| **Vídeos longos para ouvir à noite**: tempo de exibição altíssimo por view | Vídeos de 1h a 9h entre os que mais performaram ✅ |
+| **Títulos em lista ou promessa** ("7 Stoic Truths", "Become Unrecognizable in 30 Days") | Os títulos se repetem entre canais diferentes ✅ |
+| **Thumbnail padronizada** (estátua, fundo escuro, 2 a 5 palavras gigantes) | Print do The Stoic Method ✅ |
+| **Shorts com personagem recorrente** (gato, macaco, avó das receitas) | Boquenilce (662 mil views) ✅; SuperCatPapa e Bandar ⚠️ |
+| **Recorte de série/filme narrado** gera viral rápido | Ed Nerd Reacts (39x) ✅. **Alto risco de direitos autorais.** |
+
+**Por que viralizam (princípios para reaproveitar, não para copiar):**
+1. **A dor ou curiosidade aparece no título** e é respondida aos poucos (loop aberto).
+2. **Os primeiros 30 segundos listam dores concretas** ("a conversa que você fica repetindo…").
+3. **Promessa grande com prazo curto** ("one night", "30 days").
+4. **Consumo passivo**: dá para ouvir sem olhar a tela (dormir, dirigir, trabalhar).
+5. **Personagem recorrente** cria audiência que volta (no caso de Shorts com IA).
+
+---
+
+## 4. Ferramentas de IA (⚠️ **SUGERIDAS**: nenhum canal acima teve ferramenta comprovada)
+
+| Finalidade | Ferramenta | Preço aproximado (verifique no site) | Grátis? | Facilidade | Melhor uso | Alternativas |
+|---|---|---|---|---|---|---|
+| Roteiro | **Claude / ChatGPT / Gemini** | US$ 0 a 20 por mês | Sim, plano básico | Fácil | Rascunho, estrutura, títulos (sempre reescrever com a sua voz) | DeepSeek, Grok |
+| Imagem | **Midjourney** | US$ 10 a 120 por mês | Não | Média | Estátuas, cenas épicas, thumbnails | Leonardo, Flux, Ideogram, Nano Banana / Gemini |
+| Imagem | **Flux** (Black Forest Labs) | Por geração, via API ou agregadores (~US$ 0,03) | Via agregadores | Média | Realismo, personagens consistentes | Stable Diffusion local (grátis) |
+| Vídeo | **Kling** | US$ 6,99 a 64,99 por mês; grátis com marca d'água (~66 créditos por dia) | Sim | Fácil | Animar imagem (5 a 10 s), personagens | Hailuo, Pika |
+| Vídeo | **Google Veo 3 / 3.1** | ~US$ 0,03 a 0,40 por segundo (clipe de 8 s com áudio ~US$ 3,20) | Não | Fácil | Cenas cinematográficas com som | Sora, Runway |
+| Vídeo | **Runway** | Grátis com 125 créditos uma única vez; até US$ 95 por mês | Só teste | Média | Edição e efeitos com IA | — |
+| Voz | **ElevenLabs** | Plano Creator ~US$ 22 por mês (fontes divergem) | Plano gratuito limitado (confirme) | Fácil | Narração natural em vários idiomas | Google TTS, Azure, voz própria |
+| Animação / lipsync | **Hedra, HeyGen, Kling lip-sync** | US$ 10 a 30 por mês | Testes | Fácil | Personagem que fala | Runway Act-One |
+| Edição | **CapCut** | Grátis / Pro ~US$ 8 a 10 por mês | Sim | Muito fácil | Legenda automática, zoom lento | DaVinci Resolve (grátis, mais difícil) |
+| Thumbnail | **Canva + gerador de imagem** | Grátis / Pro | Sim | Muito fácil | Texto grande sobre imagem | Photopea (grátis) |
+| Pacote tudo-em-um | **Higgsfield, InVideo** | US$ 20 a 50 por mês | Testes | Fácil | Vários modelos numa assinatura | Pagar ferramentas separadas (~US$ 75+ por mês) |
+| Organização | **Notion / Google Sheets / Trello** | Grátis | Sim | Fácil | Calendário editorial, banco de roteiros | Airtable |
+
+**Custo mínimo viável do seu formato** (estoicismo com 1 imagem): Claude ou ChatGPT grátis + imagem grátis (domínio público ou Gemini) + **sua voz** + CapCut grátis + Canva grátis = **R$ 0**. Com voz de IA: cerca de US$ 22 por mês.
+
+---
+
+## 5. Idiomas e mercados
+
+| Idioma | Audiência | Concorrência (💭 estimada) | RPM | Melhor uso |
+|---|---|---|---|---|
+| **Inglês** | Enorme | **Alta** (estoicismo em inglês tem dezenas de canais clones) | **Mais alto** | Vídeos longos de autoajuda, história, sono |
+| **Espanhol** | Muito grande (Américas + Espanha). Espanha lidera inscritos em canais de IA (Kapwing ✅) | **Média** | Médio | Adaptar formatos que já funcionam em inglês |
+| **Português** | Grande. Brasil é o 3º em inscritos de canais de IA (Kapwing) | **Média-baixa** em micronichos | Baixo a médio | **Comunidade + venda de infoproduto** |
+| **Alemão / francês** | Médio | **Baixa** | **Alto** | Oportunidade escondida: RPM alto com pouca concorrência em sono e filosofia 💭 |
+| **Coreano** | Médio | Alta em Shorts de IA | Médio | Coreia lidera views de IA (Kapwing) |
+| **Hindi / indonésio / vietnamita** | Enorme | Alta em Shorts | **Baixo** | Volume de views, pouco dinheiro por view |
+| **Japonês** | Médio | Média | Médio-alto | Exige muito contexto cultural |
+
+**Formatos que funcionam em vários idiomas:** histórias para dormir, estoicismo e filosofia, mistérios históricos, animais (sem fala). **Formatos que dependem de cultura:** humor, dramas familiares (precisam ser localizados, como fizemos no seu micronicho).
+
+**Estratégia multi-idioma 💭:** um roteiro-mestre em português → tradução com IA + revisão → voz de IA em EN, ES e DE → 3 canais com o mesmo custo de roteiro. **Atenção:** cada canal precisa de identidade própria; não é para subir o mesmo vídeo em massa.
+
+---
+
+## 6. Monetização e viabilidade
+
+**Requisitos do YouTube** (página oficial, via resumo de busca):
+- **Hoje:** 1.000 inscritos + **4.000 horas** de exibição em 12 meses **ou** 10 milhões de views em Shorts em 90 dias.
+- **Nível inicial:** 500 inscritos + 3.000 horas ou 3 milhões de views em Shorts. Libera apoio de fãs e Shopping, **sem anúncios**.
+- ⚠️ **A partir de 01/02/2027** (blog oficial de 11/08/2026 confirma a mudança; os números vêm de terceiros): **8.000 horas** ou **20 milhões** de views em Shorts. Quem já está monetizado não seria afetado. → **Vantagem para quem monetizar antes de fevereiro.** Vídeos longos acumulam horas mais rápido.
+
+**RPM** (quanto o criador recebe a cada mil views), segundo estimativas de terceiros:
+
+| Categoria | RPM | Fonte |
+|---|---|---|
+| Educação e ciência | mediana US$ 10,22 | AIR (300 canais) |
+| Finanças | mediana US$ 2,01 (AIR) / US$ 4 a 12 (vidIQ) | Divergem |
+| Infantil | mediana US$ 0,33 | AIR |
+| Shorts | US$ 0,02 a 1,48 | AIR |
+| Sono, estoicismo, história | Não identificado nas fontes. 💭 Provavelmente intermediário, compensado pela duração enorme. | — |
+
+**Leitura:**
+- **Melhor retorno por view:** educação, história, finanças e autoajuda em **vídeo longo e em inglês ou alemão**.
+- **Exigem volume gigante:** Shorts de personagens de IA e conteúdo infantil. O RPM é baixíssimo, e o infantil tem a regra de "feito para crianças", que corta anúncios personalizados e comentários.
+- **Receita além de anúncios:** afiliados de ferramentas de IA (ElevenLabs, CapCut e outras pagam comissão), **infoprodutos** (seu diário estoico), patrocínios (precisa de mais de 10 mil inscritos).
+- ❗ **Nenhum faturamento citado neste documento é comprovado.** Valores como os "US$ 4 mi por ano" do Three Minutes Wisdom são **estimativas** da Kapwing. Não sabemos quais canais estão monetizados.
+
+---
+
+## 7. Políticas e riscos (⚠️ não consegui abrir as páginas oficiais; o que está abaixo vem de resumos de busca)
+
+| Política | O que diz | Risco para você |
+|---|---|---|
+| **Conteúdo inautêntico** (antigo "repetitivo", renomeado em jul/2025) | Pune conteúdo **produzido em massa, com moldes genéricos, sem contribuição criativa própria**. **IA em si é permitida.** | **Alto** se postar muitos vídeos iguais. **Baixo** com roteiro autoral e variação. |
+| **Conteúdo reutilizado** | Usar material de terceiros sem transformação | Recortes de série/filme, compilações |
+| **Direitos autorais** | 3 avisos = canal encerrado | Resumos de filmes e séries, músicas |
+| **Conteúdo alterado/sintético realista** | Obrigatório **marcar** quando algo realista pode enganar (pessoa real, evento real) | Usar rosto ou voz de famoso = **proibido** (provável causa da queda do seu canal antigo) |
+| **Voz sintética** | Permitida. Roteiro original lido por IA não viola nada. | Baixo |
+| **Infantil** | Marcar como "feito para crianças" limita a receita | Shorts de bebês e animais |
+| ⚠️ **Mudança de jul/2026** (não confirmada) | Fontes falam em subdivisão: genérico/repetitivo, "insatisfatório", **personas de IA dando conselho de saúde, jurídico, financeiro ou político** | Cuidado com "psicóloga de IA" ou "consultor financeiro de IA" |
+| **Fiscalização real** | Ondas de remoção em jan/2026 (16 canais, ~35 mi de inscritos ⚠️). CuentosFacianantes deletado ⚠️. | O formato "slop" é o mais visado |
+
+**Formatos mais seguros para o longo prazo:** narração longa com **roteiro autoral**, ponto de vista próprio, pesquisa, variação de formato e **marca** (nome, identidade, comunidade).
+
+---
+
+## 8. Oportunidades — 20 micronichos com pontuação
+
+**Pontuação (0 a 100):**
+
+| Critério | Pontos |
+|---|---|
+| Velocidade de crescimento | 20 |
+| Potencial de views | 15 |
+| Baixa concorrência | 15 |
+| Facilidade com IA | 15 |
+| Monetização | 15 |
+| Escalabilidade | 10 |
+| Adaptação para outros idiomas | 10 |
+
+**Faixas:**
+- 85–100: excepcional
+- 70–84: forte *(faixa assumida; sua mensagem foi cortada depois de "85–100")*
+- 55–69: moderada
+- abaixo de 55: fraca
+
+💭 **As notas são minha avaliação** com base nos dados acima, não números medidos.
+
+| # | Nicho → Micronicho | Idioma | Público | Formato | Conc. | IA | Viral | $ | Principais riscos | Diferencial / justificativa | **Nota** |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Estoicismo → **para mulheres que seguram tudo** (seu micronicho) | PT → ES | Mulheres de 28 a 50 anos | Longo, 30 min a 2h | Baixa | Alta | Alta | Média + infoproduto | Inautêntico se for genérico | Nenhum canal PT é dono do tema. Os campeões em EN (165x, 147x) usam dores de autoestima. | **86** |
+| 2 | Histórias para dormir → **cozy stories para adultos** | EN / DE | Adultos com insônia | Longo, 1h a 3h, 1 imagem | Média | Alta | Média | Alta | Saturação em EN | 443x (Sleep Stories), 13x (Adult Sleep Story Co) | **84** |
+| 3 | Estoicismo → **versão para dormir**, "1 noite" | EN | Adultos de 25 a 45 anos | 3h a 5h | Média-alta | Alta | Alta | Alta | Clones | The Stoic Method: 157 mil views em um vídeo de 4h32 | **83** |
+| 4 | Estoicismo / sono → **alemão** | DE | Adultos | Longo | **Muito baixa** 💭 | Alta | Média | **Alta** (RPM DE) | Exige revisão nativa | Formato comprovado em EN + mercado pouco explorado | **82** |
+| 5 | Histórias de fantasmas / folclore → **por região** (Irlanda, sertão brasileiro, lendas mexicanas) | EN / ES / PT | Fãs de terror leve | Longo para dormir | Baixa | Alta | Média | Média | Sustos não combinam com sono | Celticism: 4,2x com voz humana, série de mais de 100 volumes | **80** |
+| 6 | História → **"como as pessoas viviam em…"** (cotidiano antigo) | EN / ES | Curiosos, 25 a 55 anos | Longo, 30 a 60 min | Média | Alta | Alta | **Alta** (educação) | Erros históricos | Secret Lives of Ancient Humans ⚠️ (~68 mil inscritos em ~5 meses); educação tem o maior RPM | **82** |
+| 7 | Sono + situação inusitada → **"como dormir preso em…"** (trem na neve, farol, estação polar) | EN | Insones | Longo, 1h a 2h | Baixa | Alta | Média | Alta | Fora isso, nenhum | Sleep Dude: 230 inscritos e um vídeo com 10x a média | **79** |
+| 8 | Estoicismo / psicologia → **espanhol** | ES | Latinos de 25 a 45 anos | Longo | Média | Alta | Alta | Média | Concorrência crescente | Espanha lidera inscritos de IA; formato comprovado | **79** |
+| 9 | Personagem recorrente → **"vovó cozinheira" contando histórias** | PT / ES | Famílias, adultos | Shorts + compilados longos | Baixa | Alta | **Muito alta** | Média | Virar slop; infantil | Boquenilce: 663 mil views, 23x a média | **77** |
+| 10 | Psicologia → **dependência emocional / narcisismo explicados** | PT / ES | Mulheres | Longo | Média | Alta | Alta | Média + infoproduto | Não se passar por terapeuta | Dores de "migalhas" e "rejeição" performam em PT | **76** |
+| 11 | Finanças → **"psicologia do dinheiro" para endividados** (sem citar famosos) | PT / ES | Classe C, 25 a 45 anos | Longo | Média | Alta | Média | **Alta** | Regra de persona financeira de IA ⚠️ | Casual Finance ⚠️ (~410 mil em ~1 ano) | **74** |
+| 12 | Mistérios arqueológicos / civilizações perdidas | EN / ES | Homens de 18 a 45 anos | Longo | Alta | Alta | Alta | Alta | Pseudociência | Nicho grande, mas saturado | **72** |
+| 13 | Espiritualidade → **orações / reflexões bíblicas para dormir** | PT / ES | Cristãos | Longo, 1h a 8h | Média | Alta | Média | Média | Sensibilidade religiosa | "Simplesmente Cristo": 22x (vidIQ) | **74** |
+| 14 | Mitologia → **mitos contados como novela** (grega, nórdica, iorubá) | EN / PT | Jovens adultos | Longo + Shorts | Média | Alta | Alta | Média | Precisão | Mitos são domínio público | **73** |
+| 15 | Biografias → **figuras históricas esquecidas** (mulheres na história) | PT / ES / EN | Curiosos | Longo | Baixa | Alta | Média | Alta | Pesquisa exige tempo | Une educação (RPM alto) com seu público feminino | **73** |
+| 16 | Animais → **documentário de comportamento animal narrado** (sem fala) | Multi | Geral | Longo | Média | Média | Média | Média | Imagens de IA irreais | Funciona em qualquer idioma | **68** |
+| 17 | Microdrama de animais falantes (gato, cachorro) | Multi | Geral, jovens | Shorts | **Alta** | Alta | **Muito alta** | **Baixa** | **Máximo risco de inautêntico**; canais deletados | SuperCatPapa ⚠️ com mais de 2 mi de inscritos, mas a fiscalização é dura | **58** |
+| 18 | Construções / casas dos sonhos / mundos impossíveis | Multi | Geral | Shorts | Alta | Alta | Alta | Baixa | Slop | Visual sem idioma, porém saturado | **57** |
+| 19 | Resumo de séries e filmes | PT / ES | Fãs | Longo | Média | Média | Alta | Média | **Direitos autorais (3 avisos = fim)** | Ed Nerd Reacts: 39x, mas não é sustentável | **50** |
+| 20 | Bebês de IA / conteúdo infantil gerado | Multi | Crianças | Shorts | Alta | Alta | Alta | **Muito baixa** | Regras infantis, perda de monetização | Volume enorme, pouco dinheiro, muito risco | **45** |
+
+**Bônus (o nicho do seu marido, sem IA):** Shorts de eletricista com "isso é perigoso" (Marcus Vinnícius: 275x a média). Nota 💭 **81** como gerador de **clientes locais**, não de AdSense.
+
+---
+
+## 9. Recomendação final (como investidor)
+
+**Portfólio sugerido, em ordem:**
+1. **Canal principal (agora):** #1, *Estoicismo para a mulher que segura tudo* (PT). Você já tem nicho, pilares e o roteiro 01. Meta: **monetizar antes de 01/02/2027**, porque depois disso a regra fica mais dura (⚠️). Use vídeos longos para acumular horas.
+2. **Canal 2 (em 60 a 90 dias):** #2 ou #7, histórias para dormir em **inglês**, com 1 imagem. Tem o maior RPM e serve como "seguro" contra a sazonalidade.
+3. **Canal 3 (após validar):** o mesmo modelo traduzido para **espanhol** (#8) ou **alemão** (#4).
+4. **Evitar:** #17 a #20. Viralizam, mas são exatamente o alvo da fiscalização.
+
+---
+
+## 10. Próximos passos para completar a varredura (Fase 2)
+
+- [ ] **16/12/2026** (créditos do vidIQ renovam): `channel_stats` em Secret Lives of Ancient Humans, Sleep Stories for Restful Nights, Stoic Philosophy Rules, Boquenilce, Racional Estoico e Mente Oculta → **data de criação + histórico diário de inscritos**.
+- [ ] `channel_videos` (os 10 mais vistos) nos 3 melhores → completar a análise de vídeos virais (item 8 do pedido).
+- [ ] Buscas `outliers` em espanhol, alemão, coreano e indonésio para o item 10.
+- [ ] Liberar youtube.com e socialblade.com na rede do ambiente (opcional) para cruzar fontes.
+
+---
+
+### Fontes
+- vidIQ (outliers e channel_stats), coleta em 03/12/2026
+- [Kapwing — AI Slop Report](https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/) · [TechSpot](https://www.techspot.com/news/110735-over-21-youtube-now-ai-slop-report.html) · [The Decoder](https://the-decoder.com/one-in-five-youtube-shorts-shown-to-new-users-is-ai-generated-slop-study-finds/) · [BetaNews](https://betanews.com/2025/12/03/study-finds-ai-slop-videos-spreading-fast-across-youtube-and-theres-a-lot-of-money-being-made/) · [Vietnamnet](https://vietnamnet.vn/en/vietnam-among-top-consumers-of-low-quality-ai-videos-on-youtube-2470902.html)
+- [Branzly — Fastest Growing Faceless Channels](https://www.branzly.com/youtube-insights/fastest-growing-faceless-youtube-channels) · [Awisee](https://awisee.com/blog/successful-faceless-youtube-channels/) · [Miraflow](https://miraflow.ai/blog/faceless-youtube-channel-explosion-ai-million-subscriber-creators-2026) · [MakeAIVideo](https://makeaivideo.ai/blog/youtube-automation-examples)
+- [SocialCounts — Secret Lives of Ancient Humans](https://socialcounts.org/youtube-live-subscriber-count/UCaS30yIIV6y2zqSnHGdIGMQ)
+- [SCMP — AI pet dramas](https://www.scmp.com/news/people-culture/article/3313925/chinas-ai-generated-pet-dramas-take-internet-storm-one-amassing-100-million-views) · [Woshipm](https://www.woshipm.com/?p=6238867) · [CGTN](https://news.cgtn.com/news/2026-03-20/AI-Influence-Pet-and-fruit-microdramas-take-the-internet-by-storm-1LEUvn7BBOE/index.html) · [ARY News](https://arynews.tv/youtube-deletes-viral-ai-slop-channels-with-millions-of-subscribers) · [Medium — earnings](https://medium.com/write-a-catalyst/how-much-can-you-earn-from-ai-youtube-videos-in-2026-real-channels-views-earnings-26d4f78c5e78) · [StopFake](https://www.stopfake.org/en/ai-generated-youtube-channels-co-opt-war-coverage-to-farm-nearly-two-billion-views/)
+- [YouTube Partner Program — eligibility](https://support.google.com/youtube/answer/72851) · [Expanded YPP](https://support.google.com/youtube/answer/13429240) · [9to5Google — 2027 changes](https://9to5google.com/2026/08/10/youtube-premium-lite-expansion-monetization-changes/) · [vidIQ — 2027 changes](https://vidiq.com/es/blog/post/youtube-partner-program-changes-2027/)
+- [Revid — AI monetization policy](https://www.revid.ai/youtube-ai-monetization-policy) · [Lenspov](https://lenspov.com/articles/youtube-ai-content-demonetization-2026) · [Kompozy](https://kompozy.io/guides/youtube-ai-content-policy) · [Layer3labs](https://www.layer3labs.io/guides/youtube-ai-content-policy) · [IBTimes](https://www.ibtimes.co.uk/youtube-cracks-down-ai-generated-content-1800213) · [Flocker](https://flocker.tv/posts/youtube-inauthentic-content-ai-enforcement/)
+- [AIR — RPM by niche 2026](https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm) · [vidIQ — profitable niches](https://www.vidiq.com/blog/post/most-profitable-youtube-niches) · [OutlierKit — RPM benchmarks](https://outlierkit.com/resources/youtube-rpm-benchmarks/)
+- [Runway pricing](https://www.runwayml.com/pricing) · [Coverr — Runway/Sora/Veo/Kling](https://coverr.co/blog/runway-vs-sora-vs-veo-3-1-vs-kling-pricing-2026) · [AIMultiple — AI video pricing](https://aimultiple.com/ai-video-pricing)
+- [Agência Roque — canal dark 2026](https://www.agenciaroque.com.br/blog/canal-dark-ainda-vale-a-pena-em-2026-resposta-com-numeros) · [Falconvid](https://falconvid.ai/pt/blog/canais-dark-de-tecnologia-e-ia-que-faturam)
