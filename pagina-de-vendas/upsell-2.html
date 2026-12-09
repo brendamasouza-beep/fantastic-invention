@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20 Minutos que Rendem</title>
+<meta name="claude:search" content="Segunda página de oferta após a compra do e-book Menos Tela: guia prático de ideias de renda extra para mães que trabalham em casa, sem promessas de ganhos. Visual minimalista, capa do guia, lista do conteúdo, preço e botões de aceitar ou recusar.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calma e direta, sem pressão
+   IDEA: um cartão de oferta logo depois da compra
+   PICTURE: a capa do material e uma foto da cena que ele resolve
+   COLOUR and TYPE: os mesmos da página de vendas; Instrument Serif + Manrope
+   LAYOUT: capa à esquerda, oferta à direita; no celular, empilhado */
+
+:root{color-scheme:light;--bg:#faf7f2;--sand:#f1ebe3;--ink:#1f1d1b;--txt:#3a3632;--mute:#857a6f;--line:#e6ded4;--clay:#a65f45;--clay2:#8f4f38}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;color:var(--ink);line-height:1.05;margin:0 0 16px;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px)}h3{font-size:24px}
+.top{background:var(--ink);color:#e9e2da;text-align:center;padding:14px 20px;font-size:15px}
+.top b{color:#fff}
+.band{padding:clamp(40px,6vw,88px) max(5vw,20px)}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cover{width:100%;max-width:340px;margin:0 auto;aspect-ratio:210/297;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.06),0 24px 50px rgba(60,40,20,.18)}
+.eyebrow{font-size:13.5px;font-weight:600;color:var(--clay);display:block;margin-bottom:14px}
+.lead{font-size:18.5px}
+ul.b{list-style:none;padding:0;margin:22px 0;border-top:1px solid var(--line)}
+ul.b li{padding:12px 0 12px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+ul.b li::before{content:"✓";position:absolute;left:0;top:11px;color:var(--clay);font-weight:600}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:8px 0 20px}
+.price .v{font-family:'Instrument Serif',serif;font-size:clamp(52px,7vw,72px);line-height:1;color:var(--ink);white-space:nowrap}
+.price .v small{font-size:.42em;margin-right:4px}
+.price span{color:var(--mute);font-size:15px}
+.yes{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:16px 24px;border-radius:4px;background:var(--clay);color:#fff;font-weight:600;font-size:17px;text-decoration:none;text-align:center}
+.yes:hover{background:var(--clay2)}
+.no{display:block;text-align:center;margin-top:16px;color:var(--mute);font-size:15px;text-decoration:underline;padding:10px}
+.yes:focus-visible,.no:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.note{font-size:13.5px;color:var(--mute);text-align:center;margin-top:12px}
+.photo{max-width:1080px;margin:0 auto;padding:0 max(5vw,20px) clamp(40px,6vw,80px)}
+.photo img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:2px}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute);padding:28px 20px;text-align:center}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr)}.cover{max-width:220px}.photo img{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<div class="top"><b>Seu pedido foi confirmado.</b> O e-book já está a caminho do seu e-mail. Uma última oferta, pensada para os minutos que você vai ganhar:</div>
+<section class="band"><div class="wrap">
+<img class="cover" src="img/upsell2.jpg" alt="Capa: 20 Minutos que Rendem" width="700" height="990">
+<div>
+<span class="eyebrow">Para o tempo que você vai recuperar</span>
+<h1>E se parte desses 20 minutos <em>virasse renda?</em></h1>
+<p class="lead">Um guia honesto, sem promessas mágicas, com ideias de renda extra que cabem na rotina de quem cuida dos filhos sozinha.</p>
+<ul class="b"><li>15 ideias com o que cada uma exige, quanto custa para começar e se dá para fazer com a criança por perto</li><li>Inventário para descobrir qual caminho combina com você</li><li>Ficha para calcular quanto cobrar sem trabalhar de graça</li><li>Plano de 7 dias para buscar o primeiro cliente</li><li>Organização da semana em blocos de tempo</li><li>MEI explicado de forma simples e os golpes que miram mães em casa</li></ul>
+<div class="price"><div class="v"><small>R$</small>27</div><span>pagamento único</span></div>
+<a class="yes" id="sim" href="#">Sim, quero o 20 Minutos que Rendem</a>
+<a class="no" id="nao" href="#">Não, obrigada. Quero finalizar meu pedido.</a>
+<p class="note">E-book em PDF de 11 páginas. Este guia não promete valores de ganho: o resultado depende do seu tempo, da sua região e da sua constância.</p>
+</div></div></section>
+<div class="photo"><img src="img/x2.jpg" alt="Mãe trabalhando no computador enquanto o filho brinca ao lado" width="820" height="615" loading="lazy"></div>
+<footer>Material educativo. Não substitui a orientação de profissionais. Imagens meramente ilustrativas.</footer>
+<script>
+{
+ // Cole aqui os links de "aceitar" e "recusar" que a plataforma (Kiwify, Hotmart etc.) gera para este upsell.
+ const UPSELL2_SIM = "";
+ const UPSELL2_NAO = "";
+ if (UPSELL2_SIM) document.getElementById('sim').href = UPSELL2_SIM;
+ if (UPSELL2_NAO) document.getElementById('nao').href = UPSELL2_NAO;
+}
+</script>
+</body>
+</html>

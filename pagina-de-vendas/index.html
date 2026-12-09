@@ -110,6 +110,15 @@ p{margin:0 0 16px}
 .offer .btn{width:100%}
 .offer .note{color:#b8ada2;text-align:center}
 
+/* bônus */
+.bonus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:44px}
+.bonus article{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:22px;align-items:start;border-top:1px solid var(--ink);padding-top:22px}
+.bonus img{width:100%;aspect-ratio:210/297;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.06),0 14px 30px rgba(60,40,20,.14)}
+.bonus small{font-size:13px;font-weight:600;color:var(--clay)}
+.bonus h3{margin:4px 0 8px}
+.bonus p{font-size:15.5px;margin:0}
+@media(max-width:700px){.bonus{grid-template-columns:minmax(0,1fr)}.bonus article{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px}}
+
 /* garantia */
 .guar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;max-width:860px;margin:0 auto}
 .seal{width:120px;height:120px;border-radius:50%;border:1px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:12.5px;line-height:1.2;color:var(--mute)}
@@ -290,6 +299,17 @@ footer a{color:var(--txt)}
  </div>
 </section>
 
+<section class="band sand" id="bonus">
+ <div class="wrap">
+  <div class="narrow"><span class="eyebrow">Incluso na compra</span><h2>Dois bônus para você usar desde o primeiro dia.</h2>
+  <p>Junto com o e-book, você recebe dois materiais extras, no mesmo PDF bonito para ler no celular ou imprimir.</p></div>
+  <div class="bonus">
+   <article><img src="img/bonus1.jpg" alt="Capa do bônus 30 brincadeiras sem nenhum material" width="700" height="990" loading="lazy"><div><small>Bônus 1 · 5 páginas</small><h3>30 brincadeiras sem nenhum material</h3><p>Para quando não dá tempo de preparar nada: brincadeiras só com o corpo e a voz, separadas por objetivo (gastar energia, acalmar, ocupar a cabeça e imaginar).</p></div></article>
+   <article><img src="img/bonus2.jpg" alt="Capa do bônus Caixas de atividades por idade" width="700" height="990" loading="lazy"><div><small>Bônus 2 · 6 páginas</small><h3>Caixas de atividades por idade</h3><p>O que colocar na caixa de 1 a 2, de 3 a 4 e de 5 a 6 anos, com checklist para imprimir, cuidados de segurança e uma folha de rodízio semanal.</p></div></article>
+  </div>
+ </div>
+</section>
+
 <section class="band offer" id="oferta">
  <div class="wrap split">
   <img class="cover" src="img/capa.jpg" alt="Capa do e-book Menos Tela, Mesmo Sem Rede de Apoio" width="700" height="990" loading="lazy">
@@ -302,6 +322,8 @@ footer a{color:var(--txt)}
     <li><span>40 atividades com fotos</span><span>incluso</span></li>
     <li><span>Roteiros: refeição, protesto e família</span><span>incluso</span></li>
     <li><span>3 páginas para imprimir</span><span>incluso</span></li>
+    <li><span>Bônus: 30 brincadeiras sem nenhum material</span><span>grátis</span></li>
+    <li><span>Bônus: Caixas de atividades por idade</span><span>grátis</span></li>
    </ul>
    <div class="price"><div class="val"><small>R$</small>37</div><span>pagamento único</span></div>
    <a class="btn clay cta" href="#oferta">Quero meu plano agora</a>
@@ -320,6 +342,7 @@ footer a{color:var(--txt)}
 <section class="band" style="padding-top:0">
  <div class="wrap narrow center"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
  <div class="faq">
+  <details><summary>Os bônus vêm junto?</summary><p>Sim. Os dois bônus chegam no mesmo e-mail do e-book, logo depois da confirmação do pagamento, sem custo a mais.</p></details>
   <details><summary>Como eu recebo o material?</summary><p>Logo depois da confirmação do pagamento, você recebe um e-mail com o link para baixar o PDF. No Pix, costuma ser na hora; no cartão, em poucos minutos.</p></details>
   <details><summary>Preciso comprar brinquedos ou materiais?</summary><p>Não. As atividades usam coisas comuns de casa: potes, colheres, fita crepe, lençol, papel, giz de cera, arroz, macarrão. Algumas sugerem itens baratos de papelaria, como adesivos de bolinha.</p></details>
   <details><summary>Serve para qual idade?</summary><p>De 1 a 6 anos. Cada atividade traz a faixa de idade indicada, e o plano de 21 dias funciona para todas as idades dessa faixa.</p></details>
