@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menos Tela, Mesmo Sem Rede de Apoio</title>
+<meta name="claude:search" content="Página de vendas minimalista de um e-book em PDF para mães: plano de 21 dias e 40 atividades para crianças de 1 a 6 anos brincarem sozinhas enquanto a mãe cozinha, toma banho ou trabalha. Fotos de casa clara em tons neutros, tipografia serifada elegante, oferta, garantia e perguntas frequentes.">
+<meta name="description" content="Plano de 21 dias com 40 atividades para seu filho de 1 a 6 anos brincar sozinho nos minutos em que você precisa das mãos livres. Sem babá e sem culpa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calma, adulta e acolhedora; de mãe para mãe, sem exagero
+   IDEA: uma revista de casa e família, com fotos de luz natural e muito respiro
+   PICTURE: fotos da criança brincando sozinha em casas claras, em tamanho grande
+   COLOUR and TYPE: branco quente, tinta quase preta, argila só nos botões; Instrument Serif + Manrope
+   LAYOUT: coluna larga, fotos grandes, linhas finas, um botão fixo no celular */
+:root{color-scheme:light;--bg:#faf7f2;--paper:#fff;--sand:#f1ebe3;--ink:#1f1d1b;--txt:#3a3632;--mute:#857a6f;--line:#e6ded4;--clay:#a65f45;--clay2:#8f4f38}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 'Manrope',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;color:var(--ink);line-height:1.05;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6vw,72px)}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h3{font-size:26px;line-height:1.15;margin-bottom:8px}
+em{font-style:italic}
+p{margin:0 0 16px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(56px,8vw,120px) max(5vw,20px)}
+.narrow{max-width:700px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.eyebrow{font-size:13.5px;font-weight:600;color:var(--mute);margin-bottom:18px;display:block}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--txt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:16px 34px;border-radius:4px;background:var(--ink);color:#fff;font-weight:600;font-size:16.5px;letter-spacing:.01em;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--clay)}
+.btn:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+.btn.clay{background:var(--clay)}.btn.clay:hover{background:var(--clay2)}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+
+/* hero */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,80px);align-items:center}
+.hero .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin:26px 0 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{flex:1 1 0;padding:14px 16px 14px 0;font-size:14px;color:var(--mute);line-height:1.35}
+.facts div+div{padding-left:16px;border-left:1px solid var(--line)}
+.facts b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:30px;color:var(--ink);line-height:1.1}
+
+/* frases */
+.pains{max-width:860px;margin:36px auto 0;border-top:1px solid var(--line)}
+.pains p{margin:0;padding:22px 0;border-bottom:1px solid var(--line);font-family:'Instrument Serif',serif;font-size:clamp(22px,2.4vw,28px);line-height:1.3;color:var(--ink)}
+
+/* virada */
+.full{position:relative;min-height:clamp(420px,62vw,680px);display:flex;align-items:flex-end;color:#fff}
+.full img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,0) 35%,rgba(20,16,12,.72) 100%)}
+.full .txt{position:relative;z-index:1;max-width:760px;padding:0 max(5vw,20px) clamp(36px,5vw,64px)}
+.full h2{color:#fff;margin-bottom:12px}
+.full p{color:#f2ebe4;font-size:18px;margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.moments{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.moments li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.moments li span:last-child{color:var(--mute);white-space:nowrap;font-size:15px}
+
+/* atividades */
+.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:44px}
+.act img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;margin-bottom:16px}
+.act small{font-size:13px;font-weight:600;color:var(--clay)}
+.act h3{margin:4px 0 6px}
+.act p{font-size:15.5px;color:var(--txt);margin:0}
+
+/* conteúdo */
+.sand{background:var(--sand)}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin:44px 0 0;align-items:end}
+.pages figure{margin:0}
+.pages img{width:100%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px rgba(60,40,20,.12)}
+.pages figcaption{font-size:13.5px;color:var(--mute);margin-top:12px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-top:56px;border-top:1px solid #d9cfc3}
+.list div{padding:20px 0;border-bottom:1px solid #d9cfc3}
+.list b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.list span{font-size:15.5px;color:var(--txt)}
+
+/* semanas */
+.weeks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:44px}
+.week{border-top:1px solid var(--ink);padding-top:18px}
+.week small{font-size:13px;font-weight:600;color:var(--mute)}
+.week p{font-size:16px;margin:0}
+
+/* para quem */
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:40px}
+.fit ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.fit li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+.fit li::before{position:absolute;left:0;top:13px;font-weight:600}
+.yes li::before{content:"✓";color:var(--clay)}
+.no li::before{content:"—";color:var(--mute)}
+
+/* oferta */
+.offer{background:var(--ink);color:#e9e2da}
+.offer h2{color:#fff}
+.offer .split{align-items:center}
+.offer .cover{max-width:360px;margin:0 auto;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.items{list-style:none;padding:0;margin:26px 0;border-top:1px solid rgba(255,255,255,.16)}
+.items li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:16px}
+.items li span:last-child{color:#b8ada2;white-space:nowrap}
+.price{display:flex;align-items:baseline;gap:14px;margin:10px 0 22px;flex-wrap:wrap}
+.price .val{font-family:'Instrument Serif',serif;font-size:clamp(60px,8vw,88px);line-height:1;color:#fff;white-space:nowrap}
+.price .val small{font-size:.4em;margin-right:4px}
+.price span{color:#b8ada2;font-size:15px}
+.offer .btn{width:100%}
+.offer .note{color:#b8ada2;text-align:center}
+
+/* garantia */
+.guar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;max-width:860px;margin:0 auto}
+.seal{width:120px;height:120px;border-radius:50%;border:1px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:12.5px;line-height:1.2;color:var(--mute)}
+.seal b{font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;color:var(--ink);line-height:1}
+
+/* faq */
+.faq{max-width:780px;margin:36px auto 0;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;color:var(--ink);padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:400;color:var(--mute);flex:none}
+details[open] summary::after{content:"−"}
+details p{font-size:16px;padding-right:32px}
+
+footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--mute);padding:36px max(5vw,20px) 110px;text-align:center}
+footer p{max-width:720px;margin:0 auto 8px}
+footer a{color:var(--txt)}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(250,247,242,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .p{font-family:'Instrument Serif',serif;font-size:26px;color:var(--ink);line-height:1;white-space:nowrap}
+.sticky .p small{display:block;font-family:'Manrope',sans-serif;font-size:12px;color:var(--mute);margin-top:3px}
+.sticky .btn{min-height:48px;padding:10px 22px;font-size:15px}
+
+@media(max-width:900px){
+ .hero .wrap,.split,.offer .split{grid-template-columns:minmax(0,1fr)}
+ .hero .pic{order:-1}
+ .hero .pic img{aspect-ratio:auto;height:min(50vh,420px)}
+ .acts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pages{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .offer .cover{max-width:200px}
+}
+@media(max-width:600px){
+ body{font-size:16.5px}
+ .acts,.weeks,.fit,.list{grid-template-columns:minmax(0,1fr)}
+ .facts div{padding-right:10px}.facts div+div{padding-left:10px}
+ .facts b{font-size:26px}
+ .btn{width:100%}
+ .guar{grid-template-columns:minmax(0,1fr);text-align:center}.seal{margin:0 auto}
+ .sticky{display:flex}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">Plano de 21 dias para crianças de 1 a 6 anos</span>
+   <h1>Você não precisa de babá para tirar a tela. Precisa de <em>20 minutos de autonomia.</em></h1>
+   <p class="lead">40 atividades simples para seu filho brincar sozinho enquanto você cozinha, toma banho ou trabalha. Feito para a mãe que não tem com quem dividir.</p>
+   <div class="facts">
+    <div><b>21</b>dias, um passo curto por dia</div>
+    <div><b>40</b>atividades com o que há em casa</div>
+    <div><b>6</b>momentos do dia cobertos</div>
+   </div>
+   <a class="btn clay cta" href="#oferta">Quero o plano por R$ 19,90</a>
+   <p class="note">E-book em PDF · acesso imediato no seu e-mail · garantia de 7 dias</p>
+  </div>
+  <div class="pic"><img src="img/f1.jpg" alt="Criança brincando sozinha com massinha na mesa da cozinha enquanto a mãe cozinha ao fundo" width="1100" height="825"></div>
+ </div>
+</header>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap narrow center">
+  <span class="eyebrow">Talvez você se reconheça aqui</span>
+  <h2>Se alguma dessas frases é sua, este plano foi feito para você.</h2>
+ </div>
+ <div class="pains">
+  <p>Você liga o desenho para conseguir fazer o jantar e se sente culpada logo depois.</p>
+  <p>Já ouviu falar em "zero tela" e pensou: <em>quem cuida dele enquanto eu tomo banho?</em></p>
+  <p>Você trabalha em casa e o celular virou a única forma de ter meia hora de silêncio.</p>
+  <p>Quando você tira a tela, vem o choro, e você acaba devolvendo.</p>
+  <p>Ele só come assistindo, e você não sabe como mudar isso sem briga.</p>
+  <p>Não tem avó por perto, nem babá, nem alguém para revezar no fim do dia.</p>
+ </div>
+</section>
+
+<section class="full">
+ <img src="img/f2.jpg" alt="Mãe trabalhando no computador e o filho ao lado desenhando e carimbando papéis" width="1100" height="825" loading="lazy">
+ <div class="txt">
+  <h2>A culpa não tira a tela. Ter algo para pôr no lugar, tira.</h2>
+  <p>Brincar sozinho é uma habilidade. E dá para ensinar, começando com 5 minutos, ao seu lado.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap split">
+  <div>
+   <span class="eyebrow">Por que a tela entra</span>
+   <h2>Ela quase nunca entra por acaso.</h2>
+   <p>A tela aparece nos momentos em que você precisa das mãos livres. Se a criança aprende a se ocupar sozinha nesses minutos, a tela perde o lugar dela, aos poucos e sem guerra.</p>
+   <p>Por isso o plano é organizado pelos momentos da sua casa, e não por idade ou tipo de brincadeira.</p>
+  </div>
+  <ul class="moments">
+   <li><span>Enquanto você cozinha</span><span>20–40 min</span></li>
+   <li><span>No seu banho</span><span>10–15 min</span></li>
+   <li><span>Quando você trabalha em casa</span><span>30–60 min</span></li>
+   <li><span>No fim do dia, sem energia</span><span>15–30 min</span></li>
+   <li><span>Na fila, no mercado, no carro</span><span>10–30 min</span></li>
+   <li><span>Na hora da refeição</span><span>20–30 min</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="narrow">
+   <span class="eyebrow">Algumas das 40 atividades</span>
+   <h2>Simples, com o que você já tem em casa.</h2>
+   <p>Cada atividade traz a idade indicada, o tempo, o material e um passo a passo curto.</p>
+  </div>
+  <div class="acts" id="acts"></div>
+ </div>
+</section>
+
+<section class="band sand">
+ <div class="wrap">
+  <div class="narrow">
+   <span class="eyebrow">O que você recebe</span>
+   <h2>Um e-book de 25 páginas, ilustrado, para ler no celular ou imprimir.</h2>
+  </div>
+  <div class="pages">
+   <figure><img src="img/capa.jpg" alt="Capa do e-book" width="560" height="792" loading="lazy"><figcaption>Capa</figcaption></figure>
+   <figure><img src="img/plano.jpg" alt="Página do plano de 21 dias" width="660" height="934" loading="lazy"><figcaption>O plano de 21 dias</figcaption></figure>
+   <figure><img src="img/miolo.jpg" alt="Página com atividades ilustradas" width="661" height="935" loading="lazy"><figcaption>Atividades ilustradas</figcaption></figure>
+   <figure><img src="img/imprimivel.jpg" alt="Página para imprimir com o marcador dos 21 dias" width="660" height="934" loading="lazy"><figcaption>Páginas para imprimir</figcaption></figure>
+  </div>
+  <div class="list">
+   <div><b>Por que a tela entra</b><span>Os 6 momentos em que ela aparece e como enxergar os seus.</span></div>
+   <div><b>A regra dos 20 minutos</b><span>6 princípios para a criança brincar sem precisar de você.</span></div>
+   <div><b>O plano de 21 dias</b><span>Uma tarefa curta por dia. Na primeira semana, você não tira nada.</span></div>
+   <div><b>40 atividades ilustradas</b><span>Cozinha, banho, trabalho, fim do dia, esperas e refeição.</span></div>
+   <div><b>Roteiro da refeição sem tela</b><span>7 passos para a criança comer sem o desenho ligado.</span></div>
+   <div><b>Quando a criança protesta</b><span>O que dizer no lugar de brigar, e o que esperar.</span></div>
+   <div><b>Combinado da família</b><span>Um texto pronto para conversar com o pai ou a avó.</span></div>
+   <div><b>3 páginas para imprimir</b><span>Mapa da Tela, Quadro de Rotina e marcador dos 21 dias.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="narrow">
+   <span class="eyebrow">Como funciona</span>
+   <h2>Um momento por vez, no seu ritmo.</h2>
+  </div>
+  <div class="weeks">
+   <div class="week"><small>Semana 1</small><h3>Observar e preparar</h3><p>Você descobre em que momento a tela mais te salva e prepara uma caixinha de atividades para ele. A tela continua liberada.</p></div>
+   <div class="week"><small>Semana 2</small><h3>Trocar o primeiro momento</h3><p>A caixinha entra antes de a criança pedir a tela. O tempo aumenta aos poucos, e a refeição passa a ser sem desenho.</p></div>
+   <div class="week"><small>Semana 3</small><h3>Uma rotina que se sustenta</h3><p>Você troca o segundo momento, monta o quadro de rotina com a criança e define um horário de tela combinado, se quiser.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="full" style="min-height:clamp(380px,50vw,560px)">
+ <img src="img/f7.jpg" alt="Mãe e filho jantando juntos e rindo, sem telas na mesa" width="820" height="615" loading="lazy">
+ <div class="txt"><h2>O objetivo não é a perfeição.</h2><p>É a tela deixar de ser a única saída.</p></div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="narrow"><span class="eyebrow">Antes de comprar</span><h2>Este plano é para você?</h2></div>
+  <div class="fit">
+   <div class="yes"><h3>É para você se…</h3><ul>
+    <li>Seu filho tem entre 1 e 6 anos</li>
+    <li>Você cuida dele sozinha a maior parte do tempo</li>
+    <li>Quer diminuir a tela sem largar tudo para brincar o dia inteiro</li>
+    <li>Prefere ideias simples, com coisas que já tem em casa</li>
+   </ul></div>
+   <div class="no"><h3>Não é para você se…</h3><ul>
+    <li>Procura tratamento para atraso de fala ou de desenvolvimento: nesse caso, o caminho é o pediatra</li>
+    <li>Quer um curso em vídeo ou acompanhamento individual</li>
+    <li>Espera que a criança mude em um dia, sem nenhum protesto</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band offer" id="oferta">
+ <div class="wrap split">
+  <img class="cover" src="img/capa.jpg" alt="Capa do e-book Menos Tela, Mesmo Sem Rede de Apoio" width="560" height="792" loading="lazy">
+  <div>
+   <span class="eyebrow" style="color:#b8ada2">Acesso imediato</span>
+   <h2>Comece hoje, no seu ritmo.</h2>
+   <ul class="items">
+    <li><span>E-book "Menos Tela, Mesmo Sem Rede de Apoio"</span><span>25 páginas</span></li>
+    <li><span>Plano de 21 dias com tarefa diária</span><span>incluso</span></li>
+    <li><span>40 atividades ilustradas</span><span>incluso</span></li>
+    <li><span>Roteiros: refeição, protesto e família</span><span>incluso</span></li>
+    <li><span>3 páginas para imprimir</span><span>incluso</span></li>
+   </ul>
+   <div class="price"><div class="val"><small>R$</small>19,90</div><span>pagamento único</span></div>
+   <a class="btn clay cta" href="#oferta">Quero meu plano agora</a>
+   <p class="note">Pix ou cartão · compra segura · PDF no seu e-mail</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="guar">
+  <div class="seal"><b>7</b>dias de<br>garantia</div>
+  <div><h3>Leia, teste e decida com calma.</h3><p style="margin:0">Se em até 7 dias você achar que o plano não é para a sua família, peça o reembolso pela própria plataforma de pagamento. Você recebe 100% do valor de volta, sem precisar explicar o motivo.</p></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap narrow center"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+ <div class="faq">
+  <details><summary>Como eu recebo o material?</summary><p>Logo depois da confirmação do pagamento, você recebe um e-mail com o link para baixar o PDF. No Pix, costuma ser na hora; no cartão, em poucos minutos.</p></details>
+  <details><summary>Preciso comprar brinquedos ou materiais?</summary><p>Não. As atividades usam coisas comuns de casa: potes, colheres, fita crepe, lençol, papel, giz de cera, arroz, macarrão. Algumas sugerem itens baratos de papelaria, como adesivos de bolinha.</p></details>
+  <details><summary>Serve para qual idade?</summary><p>De 1 a 6 anos. Cada atividade traz a faixa de idade indicada, e o plano de 21 dias funciona para todas as idades dessa faixa.</p></details>
+  <details><summary>Eu trabalho fora. Funciona para mim?</summary><p>Sim. O plano é organizado pelos momentos em que você está em casa com a criança, como o jantar, o banho e o fim do dia. Você escolhe quais momentos quer trocar primeiro.</p></details>
+  <details><summary>Vou ter que tirar toda a tela?</summary><p>Não. O objetivo é que a tela deixe de ser a única saída. Se você quiser manter um horário de tela, o material mostra como fazer isso de um jeito mais tranquilo.</p></details>
+  <details><summary>É um livro físico?</summary><p>Não, é um e-book em PDF. Você lê no celular, no computador ou imprime as páginas que quiser.</p></details>
+  <details><summary>Isso substitui o pediatra?</summary><p>Não. O material trata de rotina e brincadeira. Se você nota atraso na fala, pouco contato visual ou outra coisa que te preocupe, converse com o pediatra.</p></details>
+ </div>
+ <div class="center" style="text-align:center;margin-top:40px"><a class="btn clay cta" href="#oferta">Quero o plano por R$ 19,90</a></div>
+</section>
+
+<footer>
+ <p><b style="color:var(--ink)">Menos Tela, Mesmo Sem Rede de Apoio</b> · E-book digital em PDF</p>
+ <p>Material educativo. Não substitui a orientação de pediatras ou outros profissionais de saúde. Todas as atividades devem ser feitas com um adulto por perto. Imagens meramente ilustrativas.</p>
+ <p><a href="#">Política de privacidade</a> · <a href="#">Termos de uso</a> · <a href="#">Contato</a></p>
+</footer>
+
+<div class="sticky" id="sticky"><div class="p">R$ 19,90<small>PDF · acesso imediato</small></div><a class="btn clay cta" href="#oferta">Quero o plano</a></div>
+
+<script>
+{
+ // Coloque aqui o link do checkout (Kiwify, Hotmart etc.). Vazio = os botões levam até a oferta.
+ const CHECKOUT_URL = "";
+ if (CHECKOUT_URL) document.querySelectorAll('.cta').forEach(a => a.href = CHECKOUT_URL);
+
+ const ATV = [
+  ["f4","Enquanto você cozinha","Gaveta dos potes","Uma gaveta baixa só dela, com potes e tampas para encaixar, empilhar e combinar."],
+  ["f6","Enquanto você cozinha","Lavar os legumes","Ela esfrega os legumes do jantar numa bacia rasa. Está ajudando de verdade, e isso prende a atenção."],
+  ["f3","Quando você trabalha","Fita crepe no chão","Ruas e uma garagem feitas com fita crepe. Os carrinhos ganham uma cidade inteira."],
+  ["f5","Quando você trabalha","Cabana de lençol","Um cantinho só dela, com lanterna, livros e bichinhos. Muitas crianças ficam mais tempo num lugar só seu."],
+  ["f8","No fim do dia","Cesto da calma","Itens macios que só aparecem à noite. Você descansa ao lado enquanto ela desacelera."],
+  ["f9","Nas esperas","Bolsinha de espera","Um estojo com lápis, bloquinho e adesivos que só sai na fila ou no consultório, no lugar do celular."]
+ ];
+ const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ document.getElementById('acts').innerHTML = ATV.map(([img,when,t,d]) =>
+  `<article class="act"><img src="img/${img}.jpg" alt="${esc(t)}" loading="lazy" width="820" height="615"><small>${esc(when)}</small><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
+
+ const st = document.getElementById('sticky'), offer = document.getElementById('oferta');
+ let offerVisible = false;
+ new IntersectionObserver(es => { es.forEach(e => offerVisible = e.isIntersecting); upd(); }).observe(offer);
+ function upd(){ st.classList.toggle('on', window.scrollY > 500 && !offerVisible); }
+ window.addEventListener('scroll', upd, {passive:true});
+}
+</script>
+</body>
+</html>
