@@ -490,3 +490,92 @@ O dado novo **reforça e refina** o nicho que já escolhemos ("a mulher que semp
 - **Histórico de crescimento dia a dia:** usei a média desde a criação. Ainda não puxei a curva diária de cada canal, que custa créditos.
 - **Social Blade e YouTube direto:** o acesso automático foi bloqueado pelo sistema de permissões desta sessão. Não contornei o bloqueio.
 - **Créditos vidIQ:** usei cerca de 55 nesta rodada. Restam cerca de 95 até 09/01/2027.
+
+---
+
+## 15. Raio-X dos 3 canais modelo para você (vidIQ, 09/12/2026)
+
+### 15.1 こころのクセ図鑑 (JP, psicologia), o achado mais importante
+[Canal](https://www.youtube.com/channel/UCSC-fLRJIL-uVVrnetVVhzA), criado em 17/08/2026.
+
+**Curva real de crescimento (dados diários):**
+
+| Data | Inscritos | Vídeos no ar | O que aconteceu |
+|---|---|---|---|
+| 04/09 | 79 | 12 | Começo lento: vídeos de psicologia de 20–30 min |
+| 01/10 | 665 | 30 | 1,5 mês e ainda pequeno |
+| 10/11 | 4.470 | 53 | **Virada:** primeiro vídeo **"Para ouvir deitado, 1 hora"** |
+| 12 a 14/11 | 5.480 → 6.800 | 53 → 30 | **Apagou cerca de 23 vídeos antigos** que não performavam (as views totais caíram de 2,9 mi para 433 mil) |
+| 09/12 | **18.300** | 80 | **+13.800 inscritos em 1 mês** depois da virada |
+
+> 💡 É o mesmo movimento que vimos no The Stoic Method: **apagar o que não funciona** (o The Stoic Method foi de 63 para 35 vídeos) e **dobrar a aposta no formato que pegou**.
+
+**O formato que explodiu:** "【寝ながら聴く1時間】…｜50代からの、…がほどけていく心理学【睡眠導入・聞き流し】", ou seja, **"[Para ouvir deitado, 1 hora] … | A psicologia que desfaz [o medo / a solidão / o arrependimento] a partir dos 50 [para dormir, para deixar tocando]"**.
+
+| Vídeo (tradução) | Duração | Views |
+|---|---|---|
+| Para ouvir deitado 1h: "Tudo bem acordar no meio da noite" | 1h00 | **1,65 mi** |
+| Para ouvir deitado 1h: "Noites em que a cabeça não para", psicologia dos 50+ | 1h07 | 692 mil |
+| Para ouvir deitado 1h: "Tudo bem acordar cedo demais" | 1h00 | 382 mil |
+| Para ouvir deitado 1h: "Noites cansada de agradar todo mundo" | 1h01 | 271 mil |
+| Para ouvir deitado 1h: "Medo de envelhecer que não deixa dormir" | 1h07 | 165 mil |
+| Psicologia: "Quem acorda depois de 4h de sono, na verdade, é…" | 10 min | **2,64 mi** |
+| Psicologia: "Quem dorme com vídeo ou som ligado, na verdade, é…" | 25 min | 679 mil |
+| Psicologia: "Quem não consegue lembrar nomes, na verdade, é…" | 21 min | 93 mil |
+| Psicologia: "Quem não manda mensagem primeiro: não é frieza" | 16 min | 85 mil |
+
+**Os vídeos que fracassaram** (menos de 2 mil views) eram de psicologia "genérica" de 20–30 min, por exemplo "Por que o dia é longo e o ano passa rápido?". O que pegou combina três coisas: **sono + público 50+ + acolhimento** ("tudo bem…", "não é defeito seu").
+
+### 15.2 HBS 오디오드라마 (KR, audiodrama de família)
+[Canal](https://www.youtube.com/channel/UCNBKlNB_4htQhdIdz0BXCqw)
+
+- **Explosão:** de **563 para 16.800 inscritos em 14 dias** (10/10 a 24/10/2026), puxada por 1 vídeo de 3,86 mi de views.
+- **Hoje:** 34,9 mil inscritos e 11,8 mi de views.
+- **Frequência:** **2 vídeos por dia** (34 → 181 vídeos em 2 meses).
+- **Fórmula de título (todos seguem):** **"[Fala humilhante entre aspas]" + [quem humilhou] + [onde: aniversário de 70/80 anos, casamento, festa] + [a virada em 1 frase] | [nome do episódio] · 60 min de audiodrama**
+- **Personagem central:** quase sempre **a mãe, a sogra ou a nora desprezada**, que tem um talento ou um patrimônio escondido.
+
+| Título (tradução) | Views |
+|---|---|
+| "Desliguem o acompanhamento": palco montado pra humilhar no aniversário de 88 anos; a nora pegou o violão e a sogra com demência cantou junto | **3,86 mi** |
+| Trocaram o acompanhamento pra humilhar; a avó da feira cantou e o cantor veterano congelou | 735 mil |
+| "A senhora nem lê partitura": a cunhada formada em música; a cunhada da roça fechou a partitura e tocou | 655 mil |
+| "No casamento do meu filho, o lugar da mãe era a última fila" | 561 mil |
+| A nora levou a sogra de 72 anos ao banco; o bilhete que o funcionário entregou… | 380 mil |
+| "Sem um tostão", o pai foi morar com o filho; 3 meses depois a nora viu R$ 47 milhões no extrato dele | 354 mil |
+
+**Versão BR pronta** (mesmo molde, cenário brasileiro):
+- "'Mãe, senta lá no fundo': no casamento do filho médico, a costureira que pagou a faculdade dele ficou na última mesa | Audiodrama 50 min"
+- "Deixaram a avó cuidando das panelas no aniversário de 80 anos… até o convidado de honra reconhecer o nome dela | História para ouvir"
+
+### 15.3 さゆり (JP, aposentadoria para 50/60+)
+[Canal](https://www.youtube.com/channel/UC1i2e8hN7pP31pu1ECU4ptQ)
+
+**Fórmula de título:** **【prazo ou idade】 + valor em dinheiro + "muda tudo / se não souber, perde"**
+
+| Título (tradução) | Views |
+|---|---|
+| 【60+】 Quem trabalha e recebe aposentadoria ganha +6 mil ienes **pra sempre**: a regra mudou | **4,19 mi** |
+| 【Só 50+】 Hotel pela metade, passagem 60% mais barata: guia de descontos de viagem para a terceira idade | 806 mil |
+| 【50+】 Em 2027 muda a regra do salário pós-aposentadoria | 673 mil |
+| 【Alerta】 Em 2027 mudam as regras dos bancos: 5 medidas pra não ter a conta bloqueada | 579 mil |
+
+**Equivalente BR:** "60+: o que muda no INSS em 2027", "Benefícios que o idoso tem direito e ninguém conta", "Prova de vida: o que mudou". ⚠️ É tema de "seu dinheiro" (o YouTube cobra precisão): cada vídeo precisa citar a fonte oficial (gov.br/INSS).
+
+## 16. Conclusão final, refinada pelos dados
+
+**O formato vencedor para o seu caso (1 imagem, psicologia, público feminino maduro):**
+
+> **"Para ouvir deitada | 1 hora" + psicologia/estoicismo acolhedor + público 40–60+**
+> Ex.: *"Para ouvir antes de dormir (1 hora) | Quando você cuida de todo mundo e ninguém cuida de você: psicologia para mulheres que cansaram de ser fortes"*
+
+**Por que eu aposto nisso:**
+1. É **comprovado** em outro país, com curva diária: +13.800 inscritos em 1 mês.
+2. Funciona com **1 imagem fixa**: quem ouve deitada não olha a tela.
+3. Vídeo de 1 hora = **muito tempo assistido**, exatamente o que conta para as 4.000 horas da monetização.
+4. Em português ainda há **pouca concorrência** neste formato exato (sono + psicologia + mulher madura), e o seu roteiro "a forte da família" já está pronto para virar o vídeo 1.
+
+**Plano de teste (30 dias):**
+- **Semana 1:** 3 vídeos de 1h, formato "para ouvir deitada", usando os temas da forte da família, do cansaço de agradar e da culpa ao descansar.
+- **Semana 2:** 3 vídeos de 10–15 min no padrão "Quem faz X, na verdade, é…".
+- **Semanas 3–4:** dobrar o que tiver mais views por hora e **ocultar** (não apagar de cara) os vídeos que ficarem abaixo de 100 views em 7 dias.
