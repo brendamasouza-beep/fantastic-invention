@@ -27,3 +27,20 @@ São pistas sobre a pessoa, não conclusões sobre o que vender.
 - Mercado: Brasil, em português
 - 2 a 3 h por dia, como no plano antigo
 - Vai usar IA para produzir e não quer necessariamente aparecer
+
+## Mudança de rumo (pedido da pessoa)
+
+Não gostou das 4 opções da primeira pesquisa: eletricistas, professoras, igreja e confeiteiras estão descartadas. Quer algo como:
+
+1. Receitas de petiscos caseiros para pet
+2. Receitas para desinchar em 7 dias
+3. 10 formas de renda extra
+4. Receitas para quem tem gordura no fígado
+5. Receitas para quem tem diabetes
+6. Receitas para air fryer
+7. 10 formas de ganhar dinheiro com cano PVC
+8. Como tratar ansiedade
+9. Receitas para quem tem colesterol alto
+10. Receitas saudáveis na air fryer
+11. Exercícios para quem tem escoliose (acrescentada depois)
+12. Exercícios para quem tem dor no joelho (acrescentada depois)
