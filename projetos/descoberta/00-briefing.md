@@ -44,3 +44,4 @@ Não gostou das 4 opções da primeira pesquisa: eletricistas, professoras, igre
 10. Receitas saudáveis na air fryer
 11. Exercícios para quem tem escoliose (acrescentada depois)
 12. Exercícios para quem tem dor no joelho (acrescentada depois)
+13. Como viralizar e monetizar nas redes (acrescentada depois da pesquisa)
