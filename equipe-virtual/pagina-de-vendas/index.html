@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Equipe Virtual do Prestador</title>
+<meta name="claude:search" content="Página de vendas de um pacote com 5 assistentes de IA para prestadores de serviço, para usar no Claude ou no ChatGPT. A pessoa testa exemplos de cada assistente, vê o que recebe, o preço e as dúvidas. Visual azul e laranja, com uma demonstração em formato de conversa. Também chamada de landing page.">
+<meta name="description" content="5 assistentes de IA prontos para montar orçamento, responder cliente, retomar venda, postar e cobrar.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1226);--ink:light-dark(#0c1533,#eef3ff);--soft:light-dark(#dbe8ff,#16244d);--blue:light-dark(#1746d1,#1a3fae);--or:#ff6b2c;--line:light-dark(#b9c9ec,#33467e);--card:light-dark(#fff,#101a38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(35px,5vw,52px)}h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px;max-width:19em}h3{font-size:20px;line-height:1.25}
+p{max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;border:0;border-radius:10px;background:var(--or);color:#1b0a00;font:800 18px/1.2 Archivo,Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:#ff8450}:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+#draft{background:#ffe08a;color:#2b2000;padding:10px max(5vw,18px);font-size:15px}
+.hero{background:var(--blue);color:#fff}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5vw,68px);align-items:center}
+.hero p{margin:20px 0 26px;font-size:19px}.hero small{display:block;margin-top:14px;font-size:15px}
+.demo{background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:14px 14px 0 #0d2c8c}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#0c1533}
+.tabs button{border:0;background:none;color:#fff;min-height:62px;padding:8px 2px;font:600 13px/1.2 Archivo,Arial,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--or);color:#1b0a00}.tabs button:focus-visible{outline-offset:-4px;outline-color:#fff}
+.chat{padding:20px;min-height:430px;display:flex;flex-direction:column;gap:8px;background:var(--soft)}
+.chat b{font-size:14px}.msg{padding:13px 16px;border-radius:14px;white-space:pre-line;font-size:16px;line-height:1.45;max-width:92%}
+.you{background:#0c1533;color:#fff;align-self:flex-end;border-bottom-right-radius:3px;margin-bottom:10px}.chat .r{align-self:flex-end}
+.bot{background:var(--card);border-bottom-left-radius:3px}.note{font-size:14px;margin-top:auto;padding-top:8px}
+.team{border-top:2px solid var(--ink)}.team li{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+ul,ol{list-style:none;padding:0}.team h3{font-size:24px;font-weight:800}
+.steps{background:var(--soft)}.steps ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,52px)}
+.steps svg{width:100%;height:auto;max-height:170px;display:block;margin-bottom:16px}.steps p{margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0}.two>div{padding:clamp(24px,4vw,44px)}.two ul{margin-top:16px;display:grid;gap:12px}.two li{padding-left:30px;position:relative}
+.two li::before{content:"";position:absolute;left:0;top:.35em;width:15px;height:8px;border:solid var(--or);border-width:0 0 4px 4px;transform:rotate(-45deg)}
+.two .no li::before{height:0;border-width:4px 0 0;transform:none;top:.6em;border-color:currentColor}
+.yes{background:#0c1533;color:#fff}.no{background:var(--soft)}
+.offer{background:var(--blue);color:#fff}.offer .in{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.offer li{padding:12px 0;border-bottom:1px solid #6d90f5}.price{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(24px,4vw,40px)}
+.price strong{display:block;font-size:clamp(70px,10vw,104px);line-height:1;letter-spacing:-.04em;margin:8px 0}.price .btn{width:100%;margin:20px 0 14px}.price p{font-size:15px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:19px;min-height:44px}details p{padding-bottom:20px}
+footer{background:#0c1533;color:#fff;font-size:15px}footer p{max-width:80ch;margin-bottom:10px}footer a{color:#fff}
+@media(max-width:820px){.hero .in,.offer .in,.two,.steps ol{grid-template-columns:minmax(0,1fr)}.team li{grid-template-columns:minmax(0,1fr)}.hero{padding-top:34px}.demo{box-shadow:none}.steps li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;align-items:start}.steps svg{grid-row:1/3;margin:0}.steps h3{align-self:end}.btn{width:100%}}
+@media(max-width:480px){.tabs button{font-size:12.5px;letter-spacing:-.02em}.chat{padding:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div id="draft" hidden></div>
+<header class="hero band"><div class="in">
+<div><h1>O cliente chamou no WhatsApp. Sua resposta já sai pronta.</h1>
+<p>5 assistentes de IA para quem presta serviço: respondem, montam orçamento, retomam a venda, criam posts e escrevem cobranças. Você copia, cola e usa no Claude ou no ChatGPT.</p>
+<a class="btn" href="#oferta">Quero minha equipe por R$ 27</a>
+<small>Pagamento único. 7 dias para pedir o dinheiro de volta.</small></div>
+<div class="demo"><div class="tabs" role="tablist" aria-label="Escolha um assistente"></div>
+<div class="chat" id="chat" role="tabpanel" tabindex="0" aria-live="polite"></div></div>
+</div></header>
+<main>
+<section class="band"><div class="in"><h2>Cada assistente cuida de uma parte que toma o seu tempo</h2><ul class="team">
+<li><h3>Atendente</h3><p>O cliente só perguntou “quanto custa?” e você está no meio de um serviço.</p><p><b>Você recebe</b> a resposta pronta para enviar, já pedindo a foto ou a medida que falta.</p></li>
+<li><h3>Orçamentista</h3><p>O orçamento fica para a noite, e o cliente fecha com quem respondeu antes.</p><p><b>Você recebe</b> um orçamento com o que está incluído, prazo, garantia e validade.</p></li>
+<li><h3>Vendedor</h3><p>O cliente viu o valor, não respondeu, e você não sabe o que dizer.</p><p><b>Você recebe</b> três mensagens para retomar o contato sem parecer insistente.</p></li>
+<li><h3>Social media</h3><p>Você faz um ótimo serviço, mas ninguém do bairro fica sabendo.</p><p><b>Você recebe</b> roteiro de vídeo, legenda e texto para o Status.</p></li>
+<li><h3>Financeiro</h3><p>Cobrar é chato, e o dinheiro da casa se mistura com o do serviço.</p><p><b>Você recebe</b> a cobrança educada e o resumo do que entrou e saiu na semana.</p></li>
+</ul></div></section>
+<section class="steps band"><div class="in"><h2>Você instala copiando e colando</h2><ol>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M52 8h112l24 24v110H52z" fill="#fff"/><path d="M164 8v24h24z" fill="#8fb0ff"/><path d="M72 48h70M72 70h96M72 92h96" stroke="#1746d1" stroke-width="8"/><path d="M72 114h50" stroke="#ff6b2c" stroke-width="8"/><path d="m132 124 56-56 14 14-56 56-20 6z" fill="#ff6b2c"/><path d="m132 124 14 14-20 6z" fill="#0c1533"/></svg><h3>Preencha a ficha da sua empresa</h3><p>Serviços, bairros, horários, garantia e o seu jeito de falar.</p></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="22" y="12" width="126" height="92" rx="8" fill="#8fb0ff"/><rect x="82" y="42" width="136" height="98" rx="8" fill="#0c1533"/><path d="M100 68h70M100 90h98M100 112h84" stroke="#fff" stroke-width="8"/><circle cx="204" cy="56" r="7" fill="#ff6b2c"/></svg><h3>Cole em um projeto</h3><p>Crie um projeto no Claude ou no ChatGPT e cole o texto do assistente com a ficha.</p></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="72" y="4" width="96" height="144" rx="14" fill="#0c1533"/><rect x="80" y="16" width="80" height="116" rx="5" fill="#fff"/><rect x="104" y="28" width="48" height="24" rx="6" fill="#1746d1"/><rect x="88" y="62" width="58" height="42" rx="6" fill="#ff6b2c"/><path d="M97 76h40M97 90h26" stroke="#1b0a00" stroke-width="5"/></svg><h3>Cole a mensagem do cliente</h3><p>Leia a resposta, ajuste o que quiser e envie.</p></li>
+</ol></div></section>
+<section class="two"><div class="yes"><h3>O que a equipe faz</h3><ul><li>Escreve no seu jeito de falar</li><li>Pergunta quando falta uma informação</li><li>É instruída a usar só os preços que você informou</li><li>Marca com [CONFIRMAR] o que você precisa checar</li></ul></div>
+<div class="no"><h3>O que ela não faz</h3><ul><li>Não responde o WhatsApp sozinha: você copia e envia</li><li>Não garante vendas</li><li>Não substitui contador nem decisão técnica sua</li><li>Não é infalível: leia sempre antes de enviar</li></ul></div></section>
+<section class="offer band" id="oferta"><div class="in"><div><h2>Tudo o que você recebe</h2><ul>
+<li>5 assistentes prontos para copiar e colar</li><li>Ficha da Empresa para personalizar todos eles</li><li>Guia de instalação passo a passo</li><li>Um teste para cada assistente, para conferir se ficou certo</li><li>Funciona também nas versões grátis, dentro dos limites de uso de cada uma</li></ul></div>
+<div class="price"><h3>Equipe Virtual do Prestador</h3><strong>R$ 27</strong><p>Pagamento único, sem mensalidade.</p><button class="btn" id="buy">Comprar agora</button><p>Se não servir para você, peça o reembolso em até 7 dias depois da compra e receba 100% do valor de volta.</p></div></div></section>
+<section class="band"><div class="in"><h2>Dúvidas antes de comprar</h2>
+<details open><summary>Preciso pagar o Claude ou o ChatGPT?</summary><p>Não para começar. Os dois têm versão grátis com projetos. As versões grátis têm limite de mensagens, e os planos pagos são opcionais, contratados direto com cada empresa.</p></details>
+<details><summary>Nunca usei inteligência artificial. Consigo?</summary><p>Se você sabe copiar e colar um texto, consegue seguir o guia. Comece pelo Atendente e instale os outros depois.</p></details>
+<details><summary>Funciona no celular?</summary><p>Sim. Para instalar, o computador é mais confortável por causa dos textos longos. Depois, você usa pelo celular na mesma conta.</p></details>
+<details><summary>Serve só para eletricista?</summary><p>Não. Serve também para encanador, pintor, técnico de ar-condicionado, montador, marido de aluguel e outros serviços feitos por orçamento. A ficha adapta os assistentes ao seu trabalho.</p></details>
+<details><summary>Posso colar os dados dos meus clientes?</summary><p>Cole só o necessário para a resposta. Não inclua CPF, endereço completo, senha nem dados bancários.</p></details>
+<details><summary>Como recebo?</summary><p>O acesso chega no e-mail usado na compra, depois da confirmação do pagamento.</p></details>
+</div></section></main>
+<footer class="band"><div class="in"><p id="seller"></p><p>Produto independente, sem vínculo com a Anthropic, a OpenAI ou o WhatsApp. Os resultados dependem do uso e das informações preenchidas.</p></div></footer>
+<script>{
+// ===== PREENCHA AQUI ANTES DE DIVULGAR =====
+const CHECKOUT = "";   // link de pagamento da Kiwify ou Hotmart (https://...)
+const VENDEDOR = "";   // nome ou empresa, CPF/CNPJ, endereço e e-mail
+// ===========================================
+const $=i=>document.getElementById(i);
+const D=[
+["Atendente","Mensagem do cliente","Quanto fica pra trocar um chuveiro?","Oi! Tudo bem? Troco sim. 😊\nPara te passar o valor certo, me manda uma foto do chuveiro atual e do disjuntor dele, sem abrir nada?\nE em qual bairro você está?"],
+["Orça-mentista","Você conta o serviço","Trocar 8 tomadas. Mão de obra 25 cada, material 18 cada, deslocamento 30. Um dia, Pix.","ORÇAMENTO\nTroca de 8 tomadas\nIncluído: material, mão de obra e deslocamento\nPrazo: 1 dia\nPagamento: Pix\nGarantia: [CONFIRMAR]\n\nTotal: R$ 374,00"],
+["Vendedor","Você conta o que houve","Mandei R$ 850 pelo quadro de luz há 4 dias. Ele viu e não respondeu.","Oi! Passando para saber se ficou alguma dúvida sobre o orçamento do quadro de luz.\nSe quiser, te explico o que está incluído. Prefere por mensagem ou ligação?"],
+["Social media","Você conta o serviço do dia","Troquei uma tomada derretida. Airfryer e micro-ondas no mesmo adaptador.","CAPA: Sua tomada está esquentando?\n\nABERTURA: “Olha o que aconteceu com esta tomada.”\nMOSTRE: a peça derretida de perto.\nFALE: “Dois aparelhos potentes estavam no mesmo adaptador.”\nFINAL: “Notou algo assim? Chame um eletricista.”"],
+["Finan-ceiro","Você conta o que houve","O cliente ficou de pagar R$ 200 na sexta. Ainda não cobrei.","Oi! Tudo bem?\nPassando para lembrar do pagamento de R$ 200, combinado para sexta.\nSe já fez, me manda o comprovante, por favor? Obrigado!"]];
+const tabs=document.querySelector('.tabs');
+tabs.innerHTML=D.map((d,i)=>`<button role="tab" id="t${i}" aria-controls="chat">${d[0].replace('-','&shy;')}</button>`).join('');
+const show=i=>{[...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});const d=D[i];
+$('chat').setAttribute('aria-labelledby','t'+i);
+$('chat').innerHTML=`<b class="r">${d[1]}</b><div class="msg you">${d[2]}</div><b>Resposta para você revisar</b><div class="msg bot">${d[3]}</div><div class="note">Exemplo ilustrativo. A resposta muda conforme a sua ficha.</div>`};
+tabs.onclick=e=>{const b=e.target.closest('button');if(b)show(+b.id[1])};
+tabs.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=(+document.activeElement.id[1]+k+5)%5;show(n);$('t'+n).focus()}};
+show(0);
+const link=(id,url,txt)=>{const b=$(id);if(url){const a=document.createElement('a');a.className='btn';a.id=id;a.href=url;a.textContent=b.textContent;b.replaceWith(a)}else b.onclick=()=>{b.textContent=txt}};
+link('buy',CHECKOUT,'Vendas abrem em breve');
+$('seller').textContent=VENDEDOR;
+const f=[!CHECKOUT&&'link de pagamento',!VENDEDOR&&'dados do vendedor'].filter(Boolean);
+if(f.length){$('draft').hidden=false;$('draft').textContent='Rascunho. Falta preencher: '+f.join(', ')+'. Este aviso some sozinho.'}
+}</script></body></html>

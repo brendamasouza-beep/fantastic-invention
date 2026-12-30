@@ -1,5 +1,22 @@
 # Equipe Virtual: plano para entrar no low ticket com agentes de IA
 
+## 0. São dois mercados, com duas ofertas separadas
+
+| | Mercado 1: low ticket | Mercado 2: agentes de IA para empresas |
+|---|---|---|
+| O que você vende | Produto digital pronto | Serviço: montar a equipe virtual da empresa |
+| Quem compra | Quem quer resolver sozinho, gastando pouco | Dono de negócio que quer receber pronto |
+| Primeira oferta | Equipe Virtual do Prestador, R$ 27 | Instalação personalizada, R$ 197 |
+| Como vende | Página e checkout, em volume | Conversa e demonstração, poucas vendas de valor maior |
+| Seu trabalho | Divulgar e melhorar o produto | Entrevistar, personalizar, treinar e dar suporte |
+| Próximos produtos | Versões para salão, confeitaria, loja; outros nichos, como autoestima | Mais assistentes, ajuste mensal |
+
+**Não misture as duas ofertas na mesma página.** Elas se ajudam assim: os clientes do serviço mostram o que transformar em produto, e quem compra o produto pode pedir o serviço depois, pela mensagem de pós-venda.
+
+**Ordem:** comece pelo Mercado 2, que gera caixa com poucas vendas e sem anúncio. Use o que aprender para lançar o Mercado 1 na semana 4.
+
+---
+
 ## 1. A decisão mais importante: para quem vender
 
 Não venda "ganhe dinheiro com IA". Ali você disputa com gente de 681 mil seguidores e precisa provar faturamento que ainda não tem.
